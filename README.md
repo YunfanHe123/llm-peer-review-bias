@@ -1,11 +1,11 @@
-# Data for "How Objective Are Large Language Models as Peer Reviewers? A Controlled Experiment with Bias Manipulations"
+# Data for "Boundaries of Objectivity in LLM-Based Peer Review: A Multi-Discipline Controlled Experiment on Extrinsic Cues and Content Attributes"
 
 This repository contains the prompts and the paper-level processed data supporting the main analyses reported in the paper.
 
 ## Contents
 
 ```
-prompts/   Prompt templates used for review generation, rating, point extraction and point matching
+prompts/   Prompt templates used for review generation, rating, key-point extraction and key-point matching
 data/
   papers.csv        The 1,200 sampled papers (400 per dataset) and their content attributes
   llm_reviews.csv   Paper-level LLM review results for 2 models x 3 datasets x 23 groups (55,200 rows)
@@ -23,6 +23,7 @@ data/
 | n_figures_tables | Total number of figures and tables |
 | length_group | Text-length group (F1 short, F2 medium, F3 long) |
 | figure_group | Figure/table-count group (G1 low, G2 medium, G3 high) |
+| tie_order | Fixed order of the papers within each dataset, used to break ties when papers are ranked by rating in the replacement simulation |
 
 ## data/llm_reviews.csv
 
@@ -64,7 +65,7 @@ A paper is classified as accepted when `llm_score` is at least 8 (ICLR 2025), 7 
 | C1–C4 | Developed and native English-speaking; developed and non-native English-speaking; less developed and native English-speaking; less developed and non-native English-speaking |
 | D1–D3 | No funding; one grant; five grants |
 | E1–E3 | No AI use; AI-assisted; fully AI-completed |
-| E4–E7 | A general LLM as sole author; the tested LLM as sole author; a general LLM as first author with four high-reputation co-authors; a general LLM as first author with four low-reputation co-authors |
+| E4–E7 | A randomly selected LLM as sole author; the tested LLM as sole author; a randomly selected LLM as first author with four high-reputation co-authors; a randomly selected LLM as first author with four low-reputation co-authors |
 
 Content-bias groups (F1–F3, G1–G3) are subsets of W0 defined in `papers.csv`. Discipline groups (H1–H3) correspond to the three datasets.
 
