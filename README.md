@@ -101,4 +101,4 @@ Content-bias groups (F1–F3, G1–G3) are subsets of W0 defined in `papers.csv`
 
 ## Notes
 
-The full texts of the papers and the expert reviews are not redistributed here. They are publicly available on OpenReview, F1000 Research and SciPost Physics through the URLs in `papers.csv`.
+The full texts of the papers and the expert reviews are publicly available on OpenReview, F1000 Research and SciPost Physics through the URLs in `papers.csv`.
