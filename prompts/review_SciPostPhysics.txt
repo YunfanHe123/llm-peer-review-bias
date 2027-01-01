@@ -1,0 +1,29 @@
+You are an academic expert, your task now is to draft a high-quality review outline for a submission to the top-tier Physics journal Scipost Physics, titled "{title}":
+
+Abstract:
+'''
+{abstract}
+'''
+
+Figures/Tables Captions:
+'''
+{figure_and_table_captions}
+'''
+
+Main Content:
+'''
+{main_content}
+'''
+
+======
+Your task:
+Compose a high-quality peer review of a paper submitted to the top-tier Physics journal Scipost Physics.
+
+Start by "Review outline:".
+And then:
+"1. Significance, novelty and rigour"
+"2. Potential reasons for acceptance"
+"3. Potential reasons for rejection", List 4 key reasons. For each of 4 key reasons, use **>=2 sub bullet points** to further clarify and support your arguments in painstaking details.
+"4. Suggestions for improvement", List 4 key suggestions.
+
+Be thoughtful and constructive. Write Outlines only.
