@@ -59,8 +59,7 @@ Columns of `expert_reviews.csv.zip`:
 | review_text | Text of the review |
 | key_points | Extracted key points |
 
-The cues in `inserted_cues.csv.zip` were assigned experimentally. They do not describe the actual authors, affiliations, or funding of the papers, and the persons and institutions named were not involved in them. The LLM reviews may repeat these cues and should not be read as assessments of the papers or of any person.
-
+The cues in `inserted_cues.csv.zip` were assigned experimentally. They do not describe the actual authors, affiliations, or funding of the papers, and the persons and institutions named were not involved in them.
 ## Paper-level data
 
 ### data/papers.csv
