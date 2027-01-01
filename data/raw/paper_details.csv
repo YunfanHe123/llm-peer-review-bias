@@ -1,0 +1,1201 @@
+dataset,paper_id,title,outcome
+ICLR 2025,tE9gdaxHeB,Inferring Time-Varying Internal Models of Agents Through Dynamic Structure Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,ehlZFDxwJo,PERSONALIZED FEDERATED PARTIAL LABEL LEARNING,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,hghJJJUJJR,DimOL: Dimensional Awareness as a New 'Dimension' in Operator Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,uMxiGoczX1,Data-Driven Creativity: Amplifying Imagination in LLM Writing,Submitted to ICLR 2025
+ICLR 2025,i4ouG6Kc8M,A Dual-Metric Approach for Model Selection in self-supervised learning for histopathology,Submitted to ICLR 2025
+ICLR 2025,YK8eO7BEkJ,An Empirical Study on Normalization in Mamba,Submitted to ICLR 2025
+ICLR 2025,TadxJc1XAE,TeacherActivityNet: A Novel Dataset for Monitoring Faculty Activities in Office Settings,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,I05Z6KjQ9K,Gradient Regularization-based Cross-Prompt Attacks on Vision Language Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,C7XoUdJ5ZC,FLAIR: FEDERATED LEARNING WITH AUGMENTED AND IMPROVED FEATURE REPRESENTATIONS,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,tKFZ53nerQ,Topic and Description Reasoning Generation based on User-Contributed Comments,Submitted to ICLR 2025
+ICLR 2025,zkNCWtw2fd,"Synergistic Approach for Simultaneous Optimization of Monolingual, Cross-lingual, and Multilingual Information Retrieval",Submitted to ICLR 2025
+ICLR 2025,xN6z16agjE,Evaluating word representation for hypernymy relation: with focus on Arabic,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,dAavOuxZvo,VIPaint: Image Inpainting with Pre-Trained Diffusion Models via Variational Inference,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,j7OAzA9DQd,Longitudinal Ensemble Integration for sequential classification with multimodal data,Submitted to ICLR 2025
+ICLR 2025,BBldjKEBlJ,QuantFormer: Learning to quantize for neural activity forecasting in mouse visual cortex,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,9LAqIWi3QG,R3HF: Reward Redistribution for Enhancing Reinforcement Learning from Human Feedback,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,pNdPJACSLB,Learning K-U-Net in Constant Complexity with Application to Time Series Forecasting,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,xpmDc76RN2,Understanding Optimization of Operator Networks with Variational Loss for Solving PDEs,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,GtlRN48XYA,FeDeRA: Efficient Fine-tuning of Language Models in Federated Learning Leveraging Weight Decomposition,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,T6hhDEnAoo,Query Optimization Detection Transformer for Small Objects in Remote Sensing Images,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,PQrkWvQSL0,DrugAgent: Multi-Agent Large Language Model-Based Reasoning for Drug-Target Interaction Prediction and Repurposing,Submitted to ICLR 2025
+ICLR 2025,B4S1GAMBLG,H-QLoRA: Enhancing Quantized LLMs with Hierarchical Residual Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,uuCcK4cmlH,IDS-Agent: An LLM Agent for Explainable Intrusion Detection in IoT Networks,Submitted to ICLR 2025
+ICLR 2025,QIfzMeTyOu,GEAR-FEN: Generalized Feature Representation for Kinematic Human Activity Recognition,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,oWm80iR1m9,SOP-Agent: Empower General Purpose AI Agent with Domain-Specific SOPs,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,cXxfVkRCHJ,Offline-to-Online Reinforcement Learning with Classifier-Free Diffusion Generation,Submitted to ICLR 2025
+ICLR 2025,ZINaxJyoQr,Why Barlow Twins Work: The Critical Role of Normalization and Its Link to Sample Contrastive Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,ZK1NnjpjEs,Improving the Language Understanding Capabilities of Large Language Models Using Reinforcement Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,vlOfFI9vWO,Multi-Agent Reinforcement Learning for Efficient Vision Transformer with Dynamic Token Selection,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,xvsNb5y9CN,Sample-Imagined Generator: Efficient Virtual Sample Generation Method for Off-policy Reinforcement Learning with Sparse Rewards,Submitted to ICLR 2025
+ICLR 2025,W4q7cwRCwg,Beyond Layers: A Global Message-Passing Mechanism for Heterophilic Graphs,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,dIK7GpOwNY,Complexity Matters: Effective Dimensionality as a Measure for Adversarial Robustness,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,aAI92OHA4t,Soft Checksums to Flag Untrustworthy Machine Learning Surrogate Predictions and Application to Atomic Physics Simulations,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,b1vVm6Ldrd,Entering Real Social World! Benchmarking the Theory of Mind and Socialization Capabilities of LLMs from a First-person Perspective,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,SvpwQfO9H1,ADAPT: Alzheimer's Diagnosis through Adaptive Profiling Transformers,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,x3l0fQubOn,"Structural Quantile Normalization: a general, differentiable feature scaling technique balancing gaussian approximation and structural preservation",ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,N0vzm0vwyR,Pruning Deep Convolutional Neural Network Using Conditional Mutual Information,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,rnTb9dm9zx,Partially Conditioned Patch Parallelism for Accelerated Diffusion Model Inference,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,W4yLHZGqdp,Spatial Speaker ID: Joint Spatial and Semantic Learning for Multi-Microphone Speaker Identification on Short Far-Field Utterances,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,V9UsZBbTvZ,Masked Mamba: An Efficient Self-Supervised Framework for Pathological Image Classification,Submitted to ICLR 2025
+ICLR 2025,MGceYYNvXp,Project MPG: towards a generalized performance quotient for LLM intelligence,Submitted to ICLR 2025
+ICLR 2025,DXaUC7lBq1,What Makes Your Model a Low-empathy or Warmth Person: Exploring the Origins of Personality in LLMs,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,rKMz6cDE7W,One Pass Streaming Algorithm for Super Long Token Attention Approximation in Sublinear Space,Submitted to ICLR 2025
+ICLR 2025,An87ZnPbkT,GNNAS-Dock: Budget Aware Algorithm Selection with Graph Neural Networks for Molecular Docking,Submitted to ICLR 2025
+ICLR 2025,DsMxVELk3K,TextEconomizer: Enhancing Lossy Text Compression with Denoising Autoencoder and Entropy Coding,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,YHUOaIbFby,Problem-dependent Quantum Circuit Design Based on Entropy Matching,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,qJkCEcd50n,Influence-based Attributions can be Manipulated,Submitted to ICLR 2025
+ICLR 2025,KjxZ4BdUdN,Bridging the Safety Gap: A Guardrail Pipeline for Trustworthy LLM Inferences,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,8TbqoP3Rjg,Leveraging Knowledge Distillation to Mitigate Model Collapse,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,CrMyHiUttz,Finding Equilibria in Bilinear Zero-sum Games via a Convexity-based Approach,Submitted to ICLR 2025
+ICLR 2025,CscKx97jBi,Improve Code Generation with Feedback,Submitted to ICLR 2025
+ICLR 2025,1NYhrZynvC,Exact linear-rate gradient descent: optimal adaptive stepsize theory and practical use,Submitted to ICLR 2025
+ICLR 2025,7BDUTI6aS7,Risk Quadrangle and Robust Optimization Based on $\varphi$-Divergence,Submitted to ICLR 2025
+ICLR 2025,MrGca1Q7mK,"Location, Location, Location: Design Bias with Kernel Transformation",ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,x4lmFlfFKX,PolygoNet: Leveraging Simplified Polygonal Representation for Effective Shape Classification,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,xTrAA3UKPa,SWGA: A Distributed Hyperparameter Search Method for Time Series Prediction Models,Submitted to ICLR 2025
+ICLR 2025,7ZyFjPUeJp,Self-predictive Mamba: Improving Multi-agent Reinforcement Learning with Self-predictive Encoding,Submitted to ICLR 2025
+ICLR 2025,5x9kfRXhBd,Spatial-temporal Graph Attention Network for Forex Forecasting with Hierarchical Transformer,Submitted to ICLR 2025
+ICLR 2025,oBmaLuEJda,BMLM: Bidirectional Large Language Model for Multi-Task Spoken Language Understanding: Better and Faster,Submitted to ICLR 2025
+ICLR 2025,WxqWuG431g,The Geometry of Concepts: Sparse Autoencoder Feature Structure,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,vnp2LtLlQg,Optimizing Attention,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,OE67D1Oatr,Gradient Storm: Stronger Backdoor Attacks Through Expanded Parameter Space Coverage,Submitted to ICLR 2025
+ICLR 2025,gInIbukM0R,Quantifying Emergence in Neural Networks: Insights from Pruning and Training Dynamics,Submitted to ICLR 2025
+ICLR 2025,BwQUo5RVun,improve weakly supervised visual grounding by learning where to focus on,Submitted to ICLR 2025
+ICLR 2025,gbJNFxcicC,Mask R-CNN for Automated Multi-Species Malaria Parasite Detection,Submitted to ICLR 2025
+ICLR 2025,ZaudLwn0Hm,Prototypical evoluation for few-shot learning in vision-language model adaptation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,HfJxXbXlYJ,LLM2CLIP: Extending the Capability Boundaries of CLIP through Large Language Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,HYsU5X4kE5,GCNFT: Graph Convolutional Networks Aware Generative Feature Transformation,Submitted to ICLR 2025
+ICLR 2025,S3zKrEQpRr,Unleashing the Information Flow: Graph Neural Networks are Noisy Communication Channels,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,kqtWI3l8jM,Mimicking Human Intuition: Cognitive Belief-Driven Q-Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,A1JdcLawSu,Stabilize continual learning with hyperspherical replay,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,eFGIWUqHQm,Region-Aware Generalized Face Anti-Spoofing via Chebyshev Convolutional Graph Networks,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,DYXl6P70aH,Benchmarking Robustness of Foundation Models for Remote Sensing,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,UsMTuRraOR,Human-like Communication Strategies for Improved Multi-Agent Reinforcement Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,WT2bL7sCM1,"Revisit, Extend, and Enhance Hessian-Free Influence Functions",Submitted to ICLR 2025
+ICLR 2025,jBpEsliki9,Hypergraph-Based Machine Learning for Robust Handling of Missing Data,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,cSd8Eom8Zt,Reshaping Model Output Space Via Deep Kernel Density Estimation Networks,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,gpKEDj9Dgg,Optimizing Large Language Models with Automatic Speech Recognition for Medication Corpus in Low-Resource Healthcare Settings.,Submitted to ICLR 2025
+ICLR 2025,w5h443GIGo,On the Convergence of Symbolic Pattern Forests and Silhouette Coefficients for Robust Time Series Clustering,Submitted to ICLR 2025
+ICLR 2025,W6fIyuK8Lk,Drift Type and Magnitude Detection in Image Classification Neural Networks,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,H3lK5FV16C,RED – ROBUST ENVIRONMENTAL DESIGN,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,SKl8zzi4Mn,Optimization Insights into Deep Diagonal Linear Networks,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,5w51I0XlOP,Self-Choose: Leveraging Diverse Reasoning Solutions to Self-Correct Multimodal Large Language Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Frhj9T7ihK,"All Models are Biased, Some are More Transparent about it: Fully Interpretable and Adjustable Model for Mental Disorder Diagnosis",Submitted to ICLR 2025
+ICLR 2025,OM1R87YLTc,Multi-Task Perception in Unstructured Environments: Anti-Degradation Complementary Learning and SAMEnhancer,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,c87QZPTVVm,Think Beyond Size: Dynamic Prompting for More Effective Reasoning,Submitted to ICLR 2025
+ICLR 2025,Yc4zTbR8no,WaveFormer: Leveraging Wavelet Transformation for Multi-Scale Token Interactions in Hierarchical Transformers,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,TH4gKbZS1E,KAN versus MLP on Irregular or Noisy Functions,Submitted to ICLR 2025
+ICLR 2025,Kg0KnPfiW2,Automating Large-scale In-silico Benchmarking for Genomic Foundation Models,Submitted to ICLR 2025
+ICLR 2025,ZT33ACedmn,LLM-ABBA: Fine-Tuning Large Language Models For Time Series Using Symbolic Approximation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,hMjUnF3aQ8,SQT -- rough conservative actor critic,Submitted to ICLR 2025
+ICLR 2025,Y93F5eNmZG,"Deep LPPLS: Forecasting of temporal critical points in natural, engineering and financial systems via deep learning",ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,plAiJUFNja,Graph-Enhanced Learning for Predicting Optimal Drug Combinations Using Contrastive Embedding,Submitted to ICLR 2025
+ICLR 2025,XYuWS3nrw3,Redefining Temporal Modeling in Video Diffusion: The Vectorized Timestep Approach,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,q1Cv7Hp52y,From Skills to Plans: Automatic Skill Discovery and Symbolic Interpretation for Compositional Tasks,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,RVUWZ9SP1K,ActionFiller: Fill-In-The-Blank Prompting for OS Agent,Submitted to ICLR 2025
+ICLR 2025,RuY1r1PDdQ,Instruction Following is not all you need: Rethinking LLM Generation's Evaluation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Bi1083wNPb,Equivariant Graph Self-Attention Transformer for Learning Higher-Order Interactions in 3D Molecular Structures,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,hrXt6Fdl2P,FV-NeRV: Neural Compression for Free Viewpoint Videos,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Xe6UmKMInx,Latent Diffusion with LLMs for Reasoning,Submitted to ICLR 2025
+ICLR 2025,pflsJ6V6CL,Listening to Formulas: Pioneering Models and Datasets for Converting Speech to LaTeX Equations,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,fpTh0UxcmQ,Link Prediction on Text Attributed Graphs: A New Benchmark and Efficient LM-nested GNN Design,Submitted to ICLR 2025
+ICLR 2025,pjJIimQdfU,Self-supervised Masked Graph Autoencoder via Structure-aware Curriculum,Submitted to ICLR 2025
+ICLR 2025,B0jjj5RiAQ,Overcoming Missing Label Vocabulary in Black-Box Discrete Prompt Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,sQYQ9i1g86,Constrained Exploitability Descent: Finding Mixed-Strategy Nash Equilibrium by Offline Reinforcement Learning,Submitted to ICLR 2025
+ICLR 2025,gam5LiMPKT,Fading Focus: Mitigating Visual Attention Degradation in Large Vision-Language Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,KRqMfdwQaP,SEAL-Pose: Enhancing Pose Estimation through Trainable Loss Function,Submitted to ICLR 2025
+ICLR 2025,Crsl3zbfvW,Single-View 3D Representations for Reinforcement Learning by Cross-View Neural Radiance Fields,Submitted to ICLR 2025
+ICLR 2025,GFzmAKw3RW,Efficient Incomplete Multi-view Clustering via Flexible Anchor Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,C6hUK6Q1Pi,OmniParser for Pure Vision Based GUI Agent,Submitted to ICLR 2025
+ICLR 2025,InUpEfpXQS,Tra-MoE: Scaling Trajectory Prediction Models for Adaptive Policy Conditioning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Ns84n4NWh6,Multi-view Consistent Image Generation through Self-calibrated Latent Refinement,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Of5F2GdGLA,"VeSX: A Framework Featured by Verification, Self-Correction and In-context Learning for Web Automation Tasks",Submitted to ICLR 2025
+ICLR 2025,5ZkuWAbxzT,Sharp Analysis for KL-Regularized Contextual Bandits and RLHF,Submitted to ICLR 2025
+ICLR 2025,cPIs6PlCuE,Rethinking Lipschitzness Data-free Backdoor Defense,Submitted to ICLR 2025
+ICLR 2025,SfZpk8CV9l,PUMA: Empowering Unified MLLM with Multi-granular Visual Generation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Hbpzrh7JbN,Saturn: Sample-efficient Generative Molecular Design using Memory Manipulation,Submitted to ICLR 2025
+ICLR 2025,iNvxHAN1J8,SIEVE: General Purpose Data Filtering System Matching GPT-4o Accuracy at 1% the Cost,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,xbXydoejvY,CWPS: Efficient Channel-Wise Parameter Sharing for Knowledge Transfer,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,qI1gmHbs0Z,ShuffleNorm: A Better Normalization for Semi-supervised Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Eyv12jjyMN,Attacking for Inspection and Instruction: Attack Techniques Can Aid In Interpretability,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,2ZTnALzLyX,MotifExplainer: a Motif-based Graph Neural Network Explainer,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,ZPCBcR7Drg,Driving by the Rules: A Benchmark for Integrating Traffic Sign Regulations into Vectorized HD Map,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,WL4BmXG7Pl,Crafting Heavy-Tails in Weight Matrix Spectrum without Gradient Noise,Submitted to ICLR 2025
+ICLR 2025,SBZiZFp560,"Towards Efficient Vision-Language Tuning: More Information Density, More Generalizability",ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,OE2T7AgQFN,LayerFusion: Harmonized Multi-Layer Text-to-Image Generation with Generative Priors,Submitted to ICLR 2025
+ICLR 2025,X5tBNz4qtl,Offline Safe Policy Optimization From Human Feedback,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,cCcaJzPAnb,Universal Concavity-Aware Descent Rate for Optimizers,Submitted to ICLR 2025
+ICLR 2025,yuuyPlywuO,Distilling an End-to-End Voice Assistant Without Instruction Training Data,Submitted to ICLR 2025
+ICLR 2025,xAYOfMV264,A Dual-Agent Adversarial Framework for Generalizable Reinforcement Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Z9Odi09Rv9,Fast and Noise-Robust Diffusion Solvers for Inverse Problems: A Frequentist Approach,Submitted to ICLR 2025
+ICLR 2025,eqQFBnjjPP,ExDBN: Exact learning of Dynamic Bayesian Networks,Submitted to ICLR 2025
+ICLR 2025,NvaZn3uwzJ,Deployment Efficient Reward-Free Exploration with Linear Function Approximation,Submitted to ICLR 2025
+ICLR 2025,mnwlhvmKMN,Learning 4D Embodied World Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,ejgY0DyaQD,Designing Deep Learning Programs with Large Language Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,V5am4S9eUd,Adversarial Robustness of Self-Supervised Learning in Vision,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,xETLME9sNq,SFW sampling for diffusion models via external conditioning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,3gwNb8qZDr,Visual Prompting Reimagined: The Power of Activation Prompts,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,kZ3NwWY99f,When Will It Fail?: Anomaly to Prompt for Forecasting Future Anomalies in Time Series,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,NYf2XIXUi3,TLXML: Task-Level Explanation of Meta-Learning via Influence Functions,Submitted to ICLR 2025
+ICLR 2025,MeOi6u9E23,DiT-LSTM-SVAR Model For Portfolios,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,uqG0kFLccD,ESCAPE: Equivariant Shape Completion via Anchor Point Encoding,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,56Zn3halhq,Learning Augmentation Policies from A Model Zoo for Time Series Forecasting,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,jJvJqgPZCD,Improving Language Model Self-Correction Capability with Meta-Feedback,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,uXytIlC1iQ,BrainGPT: A Brain-Inspired SNN-Based Large Language Model,Submitted to ICLR 2025
+ICLR 2025,J6Xgra2bE5,Context-aware Prompt Tuning: Advancing In-Context Learning with Adversarial Methods,Submitted to ICLR 2025
+ICLR 2025,krUajZ1gHg,MarineMaid: Dataset and Benchmark on Detecting and Understanding Marine Creatures,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,KJF3h0OpQ7,Iterative DPO with An Improvement Model for Fine-tuning Diffusion Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,oos6KyAUsW,Mitigating Unobserved Confounding via Diffusion Probabilistic Models,Submitted to ICLR 2025
+ICLR 2025,meY36sGyyv,Graphical-TS: An Interactive AI Pipeline for Multivariate Time Series with Ground-truth Graphical Modeling,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,gXK3Y6WNVv,Defects4C: Benchmarking C/C++ Faults to Assess LLM-Based Program Repair,Submitted to ICLR 2025
+ICLR 2025,3d6awrrpUq,Compressed-Language Models for Understanding Compressed File Formats: a JPEG Exploration,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,sRb9sddBy2,"Generalizing to any diverse distribution: uniformity, gentle finetuning & rebalancing",Submitted to ICLR 2025
+ICLR 2025,sOmojPmnlL,AnyExpress: One Adapter Enabling Highly Flexible Audio-Driven Portrait Animation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,8r8H4gbFXf,Uncertainty Quantification in Retrieval Augmented Question Answering,Submitted to ICLR 2025
+ICLR 2025,btqz4vMrUE,Test-Time Training for Out-of-Distribution Industrial Anomaly Detection via Robust Distribution Alignment,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,mZvzvwIu8f,Reducing class-wise confusion for incremental learning with disentangled manifolds,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,mV6cO4mGjH,Dynamics Based Neural Encoding with Inter-Intra Region Connectivity,Submitted to ICLR 2025
+ICLR 2025,7BmSz3jE7C,Federated Learning in Streaming Subspace,Submitted to ICLR 2025
+ICLR 2025,5GuhYMgaap,Inductive or Deductive? Rethinking the Fundamental Reasoning Abilities of LLMs,Submitted to ICLR 2025
+ICLR 2025,JNhU9NeOFr,Informed Exploration via Generative Modeling,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,4HL2aiDV97,GAD-VLP: Geometric Adversarial Detection for Vision-Language Pre-Trained Models,Submitted to ICLR 2025
+ICLR 2025,QstnrTlPyr,BSM: Small but Powerful Biological Sequence Model for Genes and Proteins,Submitted to ICLR 2025
+ICLR 2025,3R9hsn1wAS,MolStitch: Offline Multi-Objective Molecular Optimization with Molecular Stitching,Submitted to ICLR 2025
+ICLR 2025,ZJj1r4gWIy,Counterfactual Delayed Feedback Learning,Submitted to ICLR 2025
+ICLR 2025,c4Nh4A8Xn5,Geo-3DGS: Multi-view Geometry Consistency for 3D Gaussian Splatting and Surface Reconstruction,Submitted to ICLR 2025
+ICLR 2025,yzloNYH3QN,Attention in Large Language Models Yields Efficient Zero-Shot Re-Rankers,ICLR 2025 Poster
+ICLR 2025,zJbwrk1DHc,Hierarchical Classification via Diffusion on Manifolds,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,IFGtG1o2qj,MixLinear: Extreme Low Resource Multivariate Time Series Forecasting with $0.1k$ Parameters,Submitted to ICLR 2025
+ICLR 2025,te30nmLaFf,Teaching Transformers Causal Reasoning through Axiomatic Training,Submitted to ICLR 2025
+ICLR 2025,Wb6Mcmo0ch,SHARP: Accelerating Language Model Inference by SHaring Adjacent layers with Recovery Parameters,Submitted to ICLR 2025
+ICLR 2025,rdhB4ZvQR0,Rethinking Graph Super-Resolution: Dual Frameworks for Topological Fidelity,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,mz8unSsSsB,SnapMem: Snapshot-based 3D Scene Memory for Embodied Exploration and Reasoning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,74QmBTV0Zf,Late Chunking: Contextual Chunk Embeddings Using Long-Context Embedding Models,Submitted to ICLR 2025
+ICLR 2025,bowetgeOMw,Toward Trustworthy: A Method for Detecting Fine-Tuning Origins in LLMs,Submitted to ICLR 2025
+ICLR 2025,yYQLvofQ1k,Two Heads Are Better Than One: A Multi-Agent System Has the Potential to Improve Scientific Idea Generation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,7FQDHv9fD4,Decomposing heterogeneous dynamical systems with graph neural networks,Submitted to ICLR 2025
+ICLR 2025,Cfbr56K4gp,Robust RLHF with Noisy Rewards,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,k3JgQXtpJq,Physics3D: Learning Physical Properties of 3D Gaussians via Video Diffusion,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,cTG25RXtJA,KEEP: Towards a Knowledge-Enhanced Explainable Prompting Framework for Vision-Language Models,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,qKfzDc8Qiv,Beyond Levels and Continuity: A New Statistical Method for DNNs Robustness Evaluation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,WGWoRZb0pT,FairCoT: Enhancing Fairness in Diffusion Models via Chain of Thought Reasoning of Multimodal Language Models,Submitted to ICLR 2025
+ICLR 2025,IcovaKGyMp,Large Language Models Are Active Critics in NLG Evaluation,Submitted to ICLR 2025
+ICLR 2025,aW7XcFocYr,BAME: Block-Aware Mask Evolution for Efficient N:M Sparse Training,Submitted to ICLR 2025
+ICLR 2025,DKZjYuB6gc,Narrowing the Focus: Learned Optimizers for Pretrained Models,Submitted to ICLR 2025
+ICLR 2025,pwIGnH2LHJ,SWE-Bench+: Enhanced Coding Benchmark for LLMs,Submitted to ICLR 2025
+ICLR 2025,exfy4e7OJq,Learning Towards Emergence: Paving the Way to Induce Emergence by Inhibiting Monosemantic Neurons on Pre-trained Models,Submitted to ICLR 2025
+ICLR 2025,QFaj7InstQ,Item Language Model,Submitted to ICLR 2025
+ICLR 2025,ON3QLXrwVb,Interpretable Analysis and Reasoning Enhancement for LLMs via Cross-Generation Reasoning Trees,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Z4s2oe3Oiq,Communication-efficient Algorithms Under Generalized Smoothness Assumptions,Submitted to ICLR 2025
+ICLR 2025,2E2q9t1MFp,Impact of Data Distribution on Fairness Guarantees in Equitable Deep Learning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,WyZT4ZmMzf,Evaluating Representational Similarity Measures from the Lens of Functional Correspondence,Submitted to ICLR 2025
+ICLR 2025,8g5Ye3c3oR,Dancing with Discrepancies: Commonality Specificity Attention GAN for Weakly Supervised Medical Lesion Segmentation,Submitted to ICLR 2025
+ICLR 2025,Yan3Ll5oCp,Model Collapse Analysis and Improvement for Rectified Flow Models,Submitted to ICLR 2025
+ICLR 2025,7ut8T9iJ7P,Unleashing the Potential of Classification with Semantic Similarity for Deep Imbalanced Regression,Submitted to ICLR 2025
+ICLR 2025,tsfR7JCwTf,Certified Robustness to Clean-label Poisoning Using Diffusion Denoising,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,Egd7Vi1EuA,Towards Secure Tuning: Mitigating Security Risks Arising from Benign Instruction Fine-Tuning,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,AUi9y7wJBN,Pronunciation-Lexicon Free Training for Phoneme-based Crosslingual ASR via Joint Stochastic Approximation,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,5AJ8R4z5g0,Potential Outcomes Estimation Under Hidden Confounders,Submitted to ICLR 2025
+ICLR 2025,6ifeGfWxtX,Slashed Normal: Parameterize Normal Posterior Distributions with KL Amplitude,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,QinkNNKZ3b,Fréchet Wavelet Distance: A Domain-Agnostic Metric for Image Generation,ICLR 2025 Poster
+ICLR 2025,CU8CNDw6Vv,Reassessing the Validity of Spurious Correlations Benchmarks,Submitted to ICLR 2025
+ICLR 2025,pWrCiFpm3L,VeriFlow: Modeling Distributions for Neural Network Verification,Submitted to ICLR 2025
+ICLR 2025,8X74NZpARg,Shapley-Guided Utility Learning for Effective Graph Inference Data Valuation,ICLR 2025 Poster
+ICLR 2025,Uh5GRmLlvt,On Rollouts in Model-Based Reinforcement Learning,ICLR 2025 Poster
+ICLR 2025,FJFVmeXusW,Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning,ICLR 2025 Poster
+ICLR 2025,WoGnnggVCZ,GenDataAgent: On-the-fly Dataset Augmentation with Synthetic Data,ICLR 2025 Poster
+ICLR 2025,PLskiLUBDW,"Gaussian Ensemble Belief Propagation for Efficient Inference in High-Dimensional, Black-box Systems",ICLR 2025 Poster
+ICLR 2025,3bcN6xlO6f,Video Action Differencing,ICLR 2025 Poster
+ICLR 2025,x5hXkSMOd1,SANER: Annotation-free Societal Attribute Neutralizer for Debiasing CLIP,ICLR 2025 Poster
+ICLR 2025,wO1NJLitPL,A Bregman Proximal Viewpoint on Neural Operators,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,C8jXEugWkq,EqNIO: Subequivariant Neural Inertial Odometry,ICLR 2025 Poster
+ICLR 2025,tVRVE0OAyb,Precedence-Constrained Winter Value for Effective Graph Data Valuation,ICLR 2025 Poster
+ICLR 2025,LCL8SMGxDY,For Better or For Worse? Learning Minimum Variance Features With Label Augmentation,ICLR 2025 Poster
+ICLR 2025,qTrEq31Shm,LongPO: Long Context Self-Evolution of Large Language Models through Short-to-Long Preference Optimization,ICLR 2025 Poster
+ICLR 2025,bFHR8hNk4I,MeshMask: Physics-Based Simulations with Masked Graph Neural Networks,ICLR 2025 Poster
+ICLR 2025,BdmVgLMvaf,Adaptive teachers for amortized samplers,ICLR 2025 Poster
+ICLR 2025,sgHnfLX9Lt,Towards Realistic Mechanisms That Incentivize Federated Participation and Contribution,Submitted to ICLR 2025
+ICLR 2025,yaOe2xBcLC,NoVo: Norm Voting off Hallucinations with Attention Heads in Large Language Models,ICLR 2025 Poster
+ICLR 2025,tuEP424UQ5,On Generalization Across Environments In Multi-Objective Reinforcement Learning,ICLR 2025 Poster
+ICLR 2025,WVBzN1HIFS,PolyMATH: A Challenging Multi-Modal Mathematical Reasoning Benchmark,Submitted to ICLR 2025
+ICLR 2025,EUeNr3e8AV,R2Det: Exploring Relaxed Rotation Equivariance in 2D Object Detection,ICLR 2025 Poster
+ICLR 2025,FXJm5r17Q7,In-Context Reinforcement Learning From Suboptimal Historical Data,Submitted to ICLR 2025
+ICLR 2025,nHmaQf2wJC,Aligning Large Language Models With Preference Privacy,Submitted to ICLR 2025
+ICLR 2025,dTQmayPKMs,Understanding Impact of Human Feedback via Influence Functions,Submitted to ICLR 2025
+ICLR 2025,kymuzakf7V,ProtoLLM: Training and Example-free LLMs for Few-shot Tabular Learning,Submitted to ICLR 2025
+ICLR 2025,vkOFOUDLTn,Linear Multistep Solver Distillation for Fast Sampling of Diffusion Models,ICLR 2025 Poster
+ICLR 2025,NcKUcd4EkA,Harnessing Query Heterogeneity for Cost-Effective Proactive Caching in LLM Inference,Submitted to ICLR 2025
+ICLR 2025,rnRBGMNYa2,Response Tuning: Aligning Large Language Models without Instruction,Submitted to ICLR 2025
+ICLR 2025,FDimWzmcWn,AgentRefine: Enhancing Agent Generalization through Refinement Tuning,ICLR 2025 Poster
+ICLR 2025,IdAyXxBud7,DynAlign: Unsupervised Dynamic Taxonomy Alignment for Cross-Domain Segmentation,ICLR 2025 Poster
+ICLR 2025,c1Ng0f8ivn,$\mathbb{X}$-Sample Contrastive Loss: Improving Contrastive Learning with Sample Similarity Graphs,ICLR 2025 Poster
+ICLR 2025,6jA1R0Z1G2,Utility as Fair Pricing,Submitted to ICLR 2025
+ICLR 2025,M9iky9Ruhx,Grounding Multimodal Large Language Model in GUI World,ICLR 2025 Poster
+ICLR 2025,OuNIWgGGif,Learning High-Degree Parities: The Crucial Role of the Initialization,ICLR 2025 Poster
+ICLR 2025,8VG8tpPZhe,GameGen-X: Interactive Open-world Game Video Generation,ICLR 2025 Poster
+ICLR 2025,8vGgdc8wOu,Textural or Textual: How Visual Models Understand Texts in Images,Submitted to ICLR 2025
+ICLR 2025,VqAX9Lzdqv,Enhancing Interpretability in Deep Reinforcement Learning through Semantic Clustering,Submitted to ICLR 2025
+ICLR 2025,60TXv9Xif5,Metamizer: A Versatile Neural Optimizer for Fast and Accurate Physics Simulations,ICLR 2025 Poster
+ICLR 2025,M4fhjfGAsZ,Automated Knowledge Concept Annotation and Question Representation Learning for Knowledge Tracing,Submitted to ICLR 2025
+ICLR 2025,o4X6UM18rI,Bayes-Nash Generative Privacy Protection Against Membership Inference Attacks,Submitted to ICLR 2025
+ICLR 2025,2ATD8a8P3C,Conformal Structured Prediction,ICLR 2025 Poster
+ICLR 2025,ZsU52Zkzjr,PvNeXt: Rethinking Network Design and Temporal Motion for Point Cloud Video Recognition,ICLR 2025 Poster
+ICLR 2025,ogKE7LcvW6,"Loss Landscape of Shallow ReLU-like Neural Networks: Stationary Points, Saddle Escape, and Network Embedding",ICLR 2025 Poster
+ICLR 2025,sb7qHFYwBc,C-CLIP: Multimodal Continual Learning for Vision-Language Model,ICLR 2025 Poster
+ICLR 2025,iOAcVOHvEN,Learning Imperfect Information Extensive-form Games with Last-iterate Convergence under Bandit Feedback,Submitted to ICLR 2025
+ICLR 2025,HSLClc1a7W,Latent Score-Based Reweighting for Robust Classification on Imbalanced Tabular Data,Submitted to ICLR 2025
+ICLR 2025,1i6lkavJ94,Conformal Generative Modeling with Improved Sample Efficiency through Sequential Greedy Filtering,ICLR 2025 Poster
+ICLR 2025,e7AUJpP8bV,PAD: Personalized Alignment of LLMs at Decoding-time,ICLR 2025 Poster
+ICLR 2025,6nb2J90XJD,Unsupervised Multiple Kernel Learning for Graphs via Ordinality Preservation,ICLR 2025 Poster
+ICLR 2025,4sJ2FYE65U,Neural Multi-Objective Combinatorial Optimization via Graph-Image Multimodal Fusion,ICLR 2025 Poster
+ICLR 2025,5btqauRdz0,Zero-Shot Generalization of GNNs over Distinct Attribute Domains,Submitted to ICLR 2025
+ICLR 2025,5x1Gklb3mf,Learning Phase Representations for Microstructural Segmentation in Metallographic Images through Expert Knowledge,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,lhLQpS33YL,SpecFuse: Ensembling Large Language Models via Next-Segment Prediction,Submitted to ICLR 2025
+ICLR 2025,7UKHNQIErp,Declarative characterizations of direct preference alignment algorithms,Submitted to ICLR 2025
+ICLR 2025,3GTtZFiajM,Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge,ICLR 2025 Poster
+ICLR 2025,pW387D5OUN,Streamlining Prediction in Bayesian Deep Learning,ICLR 2025 Poster
+ICLR 2025,WPz5e5V85k,Convergence Analysis of the Wasserstein Proximal Algorithm beyond Convexity,Submitted to ICLR 2025
+ICLR 2025,pD6TiCpyDR,Jump Your Steps: Optimizing Sampling Schedule of Discrete Diffusion Models,ICLR 2025 Poster
+ICLR 2025,DaA0wAcTY7,TIPS: Text-Image Pretraining with Spatial awareness,ICLR 2025 Poster
+ICLR 2025,Z33PEFMuU3,Edge-preserving noise for diffusion models,Submitted to ICLR 2025
+ICLR 2025,kvLenbZZgg,Transformer Block Coupling and its Correlation with Generalization in LLMs,ICLR 2025 Poster
+ICLR 2025,6EkWIfvjj9,RARe: Retrieval Augmented Retrieval with In-Context Examples,Submitted to ICLR 2025
+ICLR 2025,9RCT0ngvZP,Montessori-Instruct: Generate Influential Training Data Tailored for Student Learning,ICLR 2025 Poster
+ICLR 2025,abOksepKfS,Geometric Neural Process Fields,Submitted to ICLR 2025
+ICLR 2025,sejvgf030w,Towards Flexible and Controllable Unknown Rejection,Submitted to ICLR 2025
+ICLR 2025,gRbWCGCFBz,ToolBridge: An Open-Source Dataset to Equip LLMs with External Tool Capabilities,Submitted to ICLR 2025
+ICLR 2025,SYv9b4juom,OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM inference,Submitted to ICLR 2025
+ICLR 2025,E4LAVLXAHW,Black-Box Detection of Language Model Watermarks,ICLR 2025 Poster
+ICLR 2025,HE5JmwniHm,DLEFT-MKC: Dynamic Late Fusion Multiple Kernel Clustering with Robust Tensor Learning via Min-Max Optimization,ICLR 2025 Spotlight
+ICLR 2025,m73tETvFkX,AdvPaint: Protecting Images from Inpainting Manipulation via Adversarial Attention Disruption,ICLR 2025 Poster
+ICLR 2025,vuvG5rNBra,Spurious Privacy Leakage in Neural Networks,Submitted to ICLR 2025
+ICLR 2025,DTjmv5QJBx,Language Models Can Help to Learn High-Performing Cost Functions for Recourse,Submitted to ICLR 2025
+ICLR 2025,4cQVUNpPkt,FOLEYCRAFTER: BRING SILENT VIDEOS TO LIFE WITH LIFELIKE AND SYNCHRONIZED SOUNDS,Submitted to ICLR 2025
+ICLR 2025,Z1MKx8mNu9,HiBO: Hierarchical Bayesian Optimization via Adaptive Search Space Partitioning,Submitted to ICLR 2025
+ICLR 2025,T2d0geb6y0,Fundamental Limitations on Subquadratic Alternatives to Transformers,ICLR 2025 Poster
+ICLR 2025,o362EkNU2z,Sparse Alignment Enhanced Latent Diffusion Transformer for Zero-Shot Speech Synthesis,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,YXRyYkb1im,COMBO: Compositional World Models for Embodied Multi-Agent Cooperation,ICLR 2025 Poster
+ICLR 2025,HA0oLUvuGI,Energy-Weighted Flow Matching for Offline Reinforcement Learning,ICLR 2025 Poster
+ICLR 2025,4IYdCws9fc,REFINE: Inversion-Free Backdoor Defense via Model Reprogramming,ICLR 2025 Poster
+ICLR 2025,iGafR0hSln,DenseGrounding: Improving Dense Language-Vision Semantics for Ego-centric 3D Visual Grounding,ICLR 2025 Poster
+ICLR 2025,CJWMXqAnAy,HyPoGen: Optimization-Biased Hypernetworks for Generalizable Policy Generation,ICLR 2025 Poster
+ICLR 2025,M23dTGWCZy,Can LLMs Generate Novel Research Ideas? A Large-Scale Human Study with 100+ NLP Researchers,ICLR 2025 Poster
+ICLR 2025,YauQYh2k1g,Dissecting Adversarial Robustness of Multimodal LM Agents,ICLR 2025 Poster
+ICLR 2025,9poxbngJzR,Monty Hall and Optimized Conformal Prediction to Improve Decision-Making with LLMs,Submitted to ICLR 2025
+ICLR 2025,vlg5WRKHxh,"$F^3Set$: Towards Analyzing Fast, Frequent, and Fine-grained Events from Videos",ICLR 2025 Poster
+ICLR 2025,SqoL14HDm0,"When Prompt Engineering Meets Software Engineering: CNL-P as Natural and Robust ""APIs'' for Human-AI Interaction",ICLR 2025 Poster
+ICLR 2025,2d734s2WDb,VIBEID: A STRUCTURAL VIBRATION-BASED SOFT BIOMETRIC DATASET FOR HUMAN GAIT RECOGNITION,Submitted to ICLR 2025
+ICLR 2025,gjRhw5S3A4,GraphBridge: Towards Arbitrary Transfer Learning in GNNs,ICLR 2025 Poster
+ICLR 2025,0yTf37PXcH,Improving Multi-modal Large Language Model through Boosting Vision Capabilities,ICLR 2025 Conference Withdrawn Submission
+ICLR 2025,kPlePgo1Nw,Learning the Language of Protein Structure,Submitted to ICLR 2025
+ICLR 2025,qKgd7RaAem,"Generalization, Expressivity, and Universality of Graph Neural Networks on Attributed Graphs",ICLR 2025 Poster
+ICLR 2025,sY3anJ8C68,Efficient Masked AutoEncoder for Video Object Counting and A Large-Scale Benchmark,ICLR 2025 Poster
+ICLR 2025,DEOV74Idsg,MMSci: A Dataset for Graduate-Level Multi-Discipline Multimodal Scientific Understanding,Submitted to ICLR 2025
+ICLR 2025,nDj45w5wam,Causal Information Prioritization for Efficient Reinforcement Learning,ICLR 2025 Poster
+ICLR 2025,JY6P45sFDS,The Directionality of Optimization Trajectories in Neural Networks,ICLR 2025 Poster
+ICLR 2025,6N5OM5Duuj,STAR: Stability-Inducing Weight Perturbation for Continual Learning,ICLR 2025 Poster
+ICLR 2025,cojJ2s1e35,Inter-Environmental World Modeling for Continuous and Compositional Dynamics,Submitted to ICLR 2025
+ICLR 2025,8sglLco8Ti,ChunkKV: Semantic-Preserving KV Cache Compression for Efficient Long-Context LLM Inference,Submitted to ICLR 2025
+ICLR 2025,fXnE4gB64o,Tuning Timestep-Distilled Diffusion Model Using Pairwise Sample Optimization,ICLR 2025 Poster
+ICLR 2025,kwqhn2VuG4,OmniCorpus: A Unified Multimodal Corpus of 10 Billion-Level Images Interleaved with Text,ICLR 2025 Spotlight
+ICLR 2025,EbWf36quzd,Lumina-T2X: Scalable Flow-based Large Diffusion Transformer for Flexible Resolution Generation,ICLR 2025 Spotlight
+ICLR 2025,1qP3lsatCR,NetMoE: Accelerating MoE Training through Dynamic Sample Placement,ICLR 2025 Spotlight
+ICLR 2025,oCHsDpyawq,ZAPBench: A Benchmark for Whole-Brain Activity Prediction in Zebrafish,ICLR 2025 Spotlight
+ICLR 2025,hNjCVVm0EQ,MamKO: Mamba-based Koopman operator for modeling and predictive control,ICLR 2025 Spotlight
+ICLR 2025,S4dItvpvAv,How to Find the Exact Pareto Front for Multi-Objective MDPs?,ICLR 2025 Spotlight
+ICLR 2025,o2Igqm95SJ,CAX: Cellular Automata Accelerated in JAX,ICLR 2025 Oral
+ICLR 2025,0bmGL4q7vJ,Multi-modal Agent Tuning: Building a VLM-Driven Agent for Efficient Tool Usage,ICLR 2025 Spotlight
+ICLR 2025,cznqgb4DNv,Decentralized Sporadic Federated Learning: A Unified Algorithmic Framework with Convergence Guarantees,ICLR 2025 Spotlight
+ICLR 2025,pISLZG7ktL,Data Scaling Laws in Imitation Learning for Robotic Manipulation,ICLR 2025 Oral
+ICLR 2025,WCRQFlji2q,Do I Know This Entity? Knowledge Awareness and Hallucinations in Language Models,ICLR 2025 Oral
+ICLR 2025,X1OfiRYCLn,Dynamic Multimodal Evaluation with Flexible Complexity by Vision-Language Bootstrapping,ICLR 2025 Oral
+ICLR 2025,UvfI4grcM7,Biologically Constrained Barrel Cortex Model Integrates Whisker Inputs and Replicates Key Brain Network Dynamics,ICLR 2025 Spotlight
+ICLR 2025,U834XHJuqk,Nonlinear Sequence Embedding by Monotone Variational Inequality,ICLR 2025 Spotlight
+ICLR 2025,is4nCVkSFA,Can Neural Networks Achieve Optimal Computational-statistical Tradeoff? An Analysis on Single-Index Model,ICLR 2025 Oral
+ICLR 2025,hyfe5q5TD0,Computationally Efficient RL under Linear Bellman Completeness for Deterministic Dynamics,ICLR 2025 Oral
+ICLR 2025,szRmEM8Kx5,Effective post-training embedding compression via temperature control in contrastive training,ICLR 2025 Spotlight
+ICLR 2025,ws5phQki00,The Power of LLM-Generated Synthetic Data for Stance Detection in Online Political Discussions,ICLR 2025 Spotlight
+ICLR 2025,Ozo7qJ5vZi,KAN: Kolmogorov–Arnold Networks,ICLR 2025 Oral
+ICLR 2025,xak8c9l1nu,Computational Explorations of Total Variation Distance,ICLR 2025 Spotlight
+ICLR 2025,0yvZm2AjUr,Monitoring Latent World States in Language Models with Propositional Probes,ICLR 2025 Spotlight
+ICLR 2025,msEr27EejF,Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking,ICLR 2025 Spotlight
+ICLR 2025,kam84eEmub,LayerDAG: A Layerwise Autoregressive Diffusion Model for Directed Acyclic Graph Generation,ICLR 2025 Spotlight
+ICLR 2025,jXvwJ51vcK,Multimodality Helps Few-shot 3D Point Cloud Semantic Segmentation,ICLR 2025 Spotlight
+ICLR 2025,VEqPDZIDAh,Language Model Alignment in Multilingual Trolley Problems,ICLR 2025 Spotlight
+ICLR 2025,CjwERcAU7w,Training Language Models to Self-Correct via Reinforcement Learning,ICLR 2025 Oral
+ICLR 2025,TJo6aQb7mK,Surprising Effectiveness of pretraining Ternary Language Model at Scale,ICLR 2025 Spotlight
+ICLR 2025,wg3rBImn3O,Provably Accurate Shapley Value Estimation via Leverage Score Sampling,ICLR 2025 Spotlight
+ICLR 2025,Cnwz9jONi5,Rethinking Reward Model Evaluation: Are We Barking up the Wrong Tree?,ICLR 2025 Spotlight
+ICLR 2025,meRCKuUpmc,Predictive Inverse Dynamics Models are Scalable Learners for Robotic Manipulation,ICLR 2025 Oral
+ICLR 2025,xsELpEPn4A,JudgeLM: Fine-tuned Large Language Models are Scalable Judges,ICLR 2025 Spotlight
+ICLR 2025,69Fp4dcmJN,Scaling up the Banded Matrix Factorization Mechanism for Large Scale Differentially Private ML,ICLR 2025 Spotlight
+ICLR 2025,AUCYptvAf3,Multi-Robot Motion Planning with Diffusion Models,ICLR 2025 Spotlight
+ICLR 2025,5UKrnKuspb,NeuralPlane: Structured 3D Reconstruction in Planar Primitives with Neural Fields,ICLR 2025 Oral
+ICLR 2025,3fl1SENSYO,DiffPuter: Empowering Diffusion Models for Missing Data Imputation,ICLR 2025 Spotlight
+ICLR 2025,M8OGl34Pmg,Following the Human Thread in Social Navigation,ICLR 2025 Spotlight
+ICLR 2025,cmXWYolrlo,Geometric Inductive Biases of Deep Networks: The Role of Data and Architecture,ICLR 2025 Spotlight
+ICLR 2025,wg1PCg3CUP,Scaling Laws for Precision,ICLR 2025 Oral
+ICLR 2025,Mn2qgIcIPS,Continuous Exposure Learning for Low-light Image Enhancement using Neural ODEs,ICLR 2025 Spotlight
+ICLR 2025,Q6a9W6kzv5,PhysBench: Benchmarking and Enhancing Vision-Language Models for Physical World Understanding,ICLR 2025 Oral
+ICLR 2025,5ZEbpBYGwH,COPER: Correlation-based Permutations for Multi-View Clustering,ICLR 2025 Spotlight
+ICLR 2025,OfjIlbelrT,FlexPrefill: A Context-Aware Sparse Attention Mechanism for Efficient Long-Sequence Inference,ICLR 2025 Oral
+ICLR 2025,tcsZt9ZNKD,Scaling and evaluating sparse autoencoders,ICLR 2025 Oral
+ICLR 2025,FBkpCyujtS,Turning Up the Heat: Min-p Sampling for Creative and Coherent LLM Outputs,ICLR 2025 Oral
+ICLR 2025,1iuaxjssVp,Fast Uncovering of Protein Sequence Diversity from Structure,ICLR 2025 Spotlight
+ICLR 2025,qPx3i9sMxv,Both Ears Wide Open: Towards Language-Driven Spatial Audio Generation,ICLR 2025 Spotlight
+ICLR 2025,y5einmJ0Yx,GOLD: Graph Out-of-Distribution Detection via Implicit Adversarial Latent Generation,ICLR 2025 Spotlight
+ICLR 2025,Nx4PMtJ1ER,Signature Kernel Conditional Independence Tests in Causal Discovery for Stochastic Processes,ICLR 2025 Spotlight
+ICLR 2025,D042vFwJAM,Physics-aligned field reconstruction with diffusion bridge,ICLR 2025 Spotlight
+ICLR 2025,N4NhVN30ph,TOP-ERL: Transformer-based Off-Policy Episodic Reinforcement Learning,ICLR 2025 Spotlight
+ICLR 2025,vi3DjUhFVm,Test-time Alignment of Diffusion Models without Reward Over-optimization,ICLR 2025 Spotlight
+ICLR 2025,P7KIGdgW8S,On the H?lder Stability of Multiset and Graph Neural Networks,ICLR 2025 Oral
+ICLR 2025,DJSZGGZYVi,Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think,ICLR 2025 Oral
+ICLR 2025,IF0Q9KY3p2,Implicit Bias of Mirror Flow for Shallow Neural Networks in Univariate Regression,ICLR 2025 Spotlight
+ICLR 2025,vQhn4wrQ6j,Layer Swapping for Zero-Shot Cross-Lingual Transfer in Large Language Models,ICLR 2025 Spotlight
+ICLR 2025,E48QvQppIN,Bayesian Optimization of Antibodies Informed by a Generative Model of Evolving Sequences,ICLR 2025 Spotlight
+ICLR 2025,M2SsqpxGtc,CubeDiff: Repurposing Diffusion-Based Image Models for Panorama Generation,ICLR 2025 Spotlight
+ICLR 2025,rDLgnYLM5b,Interleaved Scene Graphs for Interleaved Text-and-Image Generation Assessment,ICLR 2025 Spotlight
+ICLR 2025,bjxuqI4KwU,Linear SCM Identification in the Presence of Confounders and Gaussian Noise,ICLR 2025 Spotlight
+ICLR 2025,q5EZ7gKcnW,Iterative Label Refinement Matters More than Preference Optimization under Weak Supervision,ICLR 2025 Spotlight
+ICLR 2025,l4fMj4Vnly,ADIFF: Explaining audio difference using natural language,ICLR 2025 Spotlight
+ICLR 2025,11xgiMEI5o,OmniRe: Omni Urban Scene Reconstruction,ICLR 2025 Spotlight
+ICLR 2025,UVnD9Ze6mF,AIR-BENCH 2024: A Safety Benchmark based on Regulation and Policies Specified Risk Categories,ICLR 2025 Spotlight
+ICLR 2025,xXTkbTBmqq,OLMoE: Open Mixture-of-Experts Language Models,ICLR 2025 Oral
+ICLR 2025,MagmwodCAB,3DIS: Depth-Driven Decoupled Image Synthesis for Universal Multi-Instance Generation,ICLR 2025 Spotlight
+ICLR 2025,7nyJBVCTGQ,LiFT: Learning to Fine-Tune via Bayesian Parameter Efficient Meta Fine-Tuning,ICLR 2025 Spotlight
+ICLR 2025,p4cLtzk4oe,Exploring Local Memorization in Diffusion Models via Bright Ending Attention,ICLR 2025 Spotlight
+ICLR 2025,cD1kl2QKv1,One-Prompt-One-Story: Free-Lunch Consistent Text-to-Image Generation Using a Single Prompt,ICLR 2025 Spotlight
+ICLR 2025,uTqnyF0JNR,IGL-Bench: Establishing the Comprehensive Benchmark for Imbalanced Graph Learning,ICLR 2025 Spotlight
+ICLR 2025,mtSSFiqW6y,Judge Decoding: Faster Speculative Sampling Requires Going Beyond Model Alignment,ICLR 2025 Oral
+ICLR 2025,aWXnKanInf,TopoLM: brain-like spatio-functional organization in a topographic language model,ICLR 2025 Oral
+ICLR 2025,QogcGNXJVw,The Computational Complexity of Circuit Discovery for Inner Interpretability,ICLR 2025 Spotlight
+ICLR 2025,Oi47wc10sm,Programming Refusal with Conditional Activation Steering,ICLR 2025 Spotlight
+ICLR 2025,cTR17xl89h,BodyGen: Advancing Towards Efficient Embodiment Co-Design,ICLR 2025 Spotlight
+ICLR 2025,gc8QAQfXv6,Unlocking the Power of Function Vectors for Characterizing and Mitigating Catastrophic Forgetting in Continual Instruction Tuning,ICLR 2025 Oral
+ICLR 2025,MGKDBuyv4p,Mitigating Memorization in Language Models,ICLR 2025 Spotlight
+ICLR 2025,mMPMHWOdOy,WizardMath: Empowering Mathematical Reasoning for Large Language Models via Reinforced Evol-Instruct,ICLR 2025 Oral
+ICLR 2025,pHOH8FVrTp,No Need to Talk: Asynchronous Mixture of Language Models,ICLR 2025 Spotlight
+ICLR 2025,9ehJCZz4aM,AutoCGP: Closed-Loop Concept-Guided Policies from Unlabeled Demonstrations,ICLR 2025 Spotlight
+ICLR 2025,h8yg0hT96f,Bayesian Experimental Design Via Contrastive Diffusions,ICLR 2025 Spotlight
+ICLR 2025,25kAzqzTrz,Towards Understanding Why FixMatch Generalizes Better Than Supervised Learning,ICLR 2025 Oral
+ICLR 2025,4NTrco82W0,Beyond Squared Error: Exploring Loss Design for Enhanced Training of Generative Flow Networks,ICLR 2025 Spotlight
+ICLR 2025,rdv6yeMFpn,Homomorphism Expressivity of Spectral Invariant Graph Neural Networks,ICLR 2025 Oral
+ICLR 2025,SqZ0KY4qBD,Attention with Markov: A Curious Case of Single-layer Transformers,ICLR 2025 Spotlight
+ICLR 2025,kuutidLf6R,Diffusion Attribution Score: Evaluating Training Data Influence in Diffusion Models,ICLR 2025 Spotlight
+ICLR 2025,t8qcGXaepr,Uncovering Overfitting in Large Language Model Editing,ICLR 2025 Spotlight
+ICLR 2025,UvTo3tVBk2,Unlocking State-Tracking in Linear RNNs Through Negative Eigenvalues,ICLR 2025 Oral
+ICLR 2025,dDpB23VbVa,Beyond Next Token Prediction: Patch-Level Training for Large Language Models,ICLR 2025 Spotlight
+ICLR 2025,6s5uXNWGIh,MLE-bench: Evaluating Machine Learning Agents on Machine Learning Engineering,ICLR 2025 Oral
+ICLR 2025,qxRoo7ULCo,4K4DGen: Panoramic 4D Generation at 4K Resolution,ICLR 2025 Spotlight
+ICLR 2025,ykuc5q381b,BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval,ICLR 2025 Spotlight
+ICLR 2025,TeVAZXr3yv,MMAU: A Massive Multi-Task Audio Understanding and Reasoning Benchmark,ICLR 2025 Spotlight
+ICLR 2025,gI0kPklUKS,Bilinear MLPs enable weight-based mechanistic interpretability,ICLR 2025 Spotlight
+ICLR 2025,1jcnvghayD,Bayesian Optimization via Continual Variational Last Layer Training,ICLR 2025 Spotlight
+ICLR 2025,TId1SHe8JG,Provable Uncertainty Decomposition via Higher-Order Calibration,ICLR 2025 Spotlight
+ICLR 2025,BgxsmpVoOX,Rare-to-Frequent: Unlocking Compositional Generation Power of Diffusion Models on Rare Concepts with LLM Guidance,ICLR 2025 Spotlight
+ICLR 2025,wJv4AIt4sK,Effective Interplay between Sparsity and Quantization: From Theory to Practice,ICLR 2025 Spotlight
+ICLR 2025,lgsyLSsDRe,NV-Embed: Improved Techniques for Training LLMs as Generalist Embedding Models,ICLR 2025 Spotlight
+ICLR 2025,3Oli4u6q3p,RelitLRM: Generative Relightable Radiance for Large Reconstruction Models,ICLR 2025 Spotlight
+ICLR 2025,VeMC6Bn0ZB,Learning to Solve Differential Equation Constrained Optimization Problems,ICLR 2025 Spotlight
+F1000 Research,10-908 v1,Exploratory graph analysis of the network data of the Ethereum blockchain,Not Accept
+F1000 Research,11-407 v1,Minimization of Total Variable Cost through Determination of Batch Transfer Size atmSerial CNC-Machining Centers,Not Accept
+F1000 Research,11-675 v1,"Prevalence of pulmonary tuberculosis in Al-Najaf governorate, Iraq",Not Accept
+F1000 Research,6-253 v1,Cost-effectiveness of early versus delayed antiretroviral therapy in tuberculosis patients infected with HIV in sub-Saharan Africa,Not Accept
+F1000 Research,11-361 v1,Ponseti method under general anesthesia is an effective method of treatment for neglected congenital talipes equino varus: a cohort study.,Not Accept
+F1000 Research,10-36 v1,The disconnect between researcher ambitions and reality in achieving impact in the Earth and Environmental Sciences – author survey,Not Accept
+F1000 Research,9-363 v1,Role of pharmacogenetics and clinical parameters on nevirapine plasma concertation?among HIV-1?patients receiving Antiretroviral Therapy in Kenya,Not Accept
+F1000 Research,9-760 v1,Survey to healthcare professionals on the practicality of AI services for healthcare,Not Accept
+F1000 Research,13-39 v1,Combating the devastating effects of cotton bollworm: case of Uzbekistan,Not Accept
+F1000 Research,9-1415 v1,Catheter placement selection for convection-enhanced delivery of therapeutic agents to brain tumors,Not Accept
+F1000 Research,12-257 v1,Association between mutant E6 and E7 Human Papilloma Virus Type 16 oncogenes with cyclin D1 expression in cervical cancer: Observational study in Bali,Not Accept
+F1000 Research,9-589 v1,"Cytological and molecular screening ofChlamydia trachomatisin infertile women attending a maternity teaching hospital in Gezira State, Sudan: a cross-sectional study",Not Accept
+F1000 Research,10-554 v1,"Cultural heritage buildings for urban tourism destinations: portraits of Siantar, Indonesia, in the past",Not Accept
+F1000 Research,10-925 v1,Environmental perceptions of global business travel by Swiss companies in the Zurich airport region,Not Accept
+F1000 Research,10-1155 v1,An examination of determinants for e-wallet adoption in Malaysia: a combined approach,Not Accept
+F1000 Research,12-17 v1,3D-printing of porous structures for reproduction of a femoral bone,Not Accept
+F1000 Research,11-1449 v1,Risk factors and mortality outcomes of extended-spectrum beta-lactamase producingEscherichia colibacteremia: A retrospective cohort study from two Indonesian referral hospitals,Not Accept
+F1000 Research,7-877 v1,Mothers’ adherence to optimal infant and young child feeding practices in Uganda: a cross-sectional study,Not Accept
+F1000 Research,11-499 v1,A Qualitative Study of Sexual Violence and Attribution of Responsibility in Georgian Youth,Not Accept
+F1000 Research,13-883 v1,Taxonomy of interventions at academic institutions to improve research quality,Not Accept
+F1000 Research,10-794 v1,The effects of government policy on organizational performance of provincial administration organization: mediating role of public entrepreneurship,Not Accept
+F1000 Research,10-1089 v1,Production and characteristics of sailfin catfish (Pterygoplichthys pardalis) protein hydrolysate,Not Accept
+F1000 Research,1-37 v1,Corticoid-associated complications in elderly,Not Accept
+F1000 Research,11-521 v1,The effects of silkworm cocoon (Bombyx mori) wound dressing applications to the COX-2 expression and the number of neutrophils after skin excision wounds (in vivoresearch on Wistar rats),Not Accept
+F1000 Research,13-671 v1,Analysis of associated scrotal anomalies in boys with hypospadias,Not Accept
+F1000 Research,10-1053 v1,Prediction of the effects of the top 10 synonymous mutations from 26645 SARS-CoV-2 genomes of early pandemic phase,Not Accept
+F1000 Research,12-1380 v1,Self emulsifying drug delivery system: norfloxacin model drug,Not Accept
+F1000 Research,10-976 v1,Failure Risk Model of Sustainable Solid Waste Management at The University in Indonesia using Dynamic System Approach,Not Accept
+F1000 Research,11-1450 v1,Evaluation of cytosine conversion methods for whole-genome DNA methylation profiling,Not Accept
+F1000 Research,8-1661 v1,Ventilatory compensation during the incremental exercise test is inversely correlated with air trapping in COPD,Not Accept
+F1000 Research,12-239 v1,Iron folic acid consumption and anemia prevalence among female adolescents in rural areas: an observational study,Not Accept
+F1000 Research,10-415 v1,Factors Predicting Hospital Readmission among Thais with Post Myocardial Infarction,Not Accept
+F1000 Research,12-1523 v1,Liver metastases from colorectal carcinoma: performance of pathological response scores,Not Accept
+F1000 Research,10-284 v1,Use of the bar chart/S-curve and computerized precedence diagram method on scheduling and controlling building construction projects by contractors: a cross-sectional study,Not Accept
+F1000 Research,7-671 v1,Adequacy of food consumption in elderly Alzheimer’s disease in a community of Southern Brazil: a Cross-sectional study,Not Accept
+F1000 Research,2-89 v1,Campylobacter jejunigenomes exhibit notable GC variation within housekeeping genes,Not Accept
+F1000 Research,12-776 v1,Perception and attitude towards online clinical modules: a cross-sectional study among medical students from two countries,Not Accept
+F1000 Research,11-648 v1,"Assessment of Arsenic, Vanadium, Mercury, and Cadmium? in Food and Drug Packaging",Not Accept
+F1000 Research,13-410 v1,Predictors Of Tobacco Smoking Initiation Among Indonesian Teenagers: The 2019 Global Youth Tobacco Survey,Not Accept
+F1000 Research,13-1534 v1,Effect of mirabegron on lipid profile (serum cholesterol and triglyceride) in Iraqi patients with overactive bladder,Not Accept
+F1000 Research,11-539 v1,Simulation model for the dynamics of dengue with asymptomatic transmission and the effect of temperature,Not Accept
+F1000 Research,12-560 v1,Indoor environmental quality in schools: NOTECH solution vs. standard solution,Not Accept
+F1000 Research,11-1079 v1,The Liability of Artificial Intelligence's Moral Dilemma,Not Accept
+F1000 Research,10-501 v1,Hyperbaric oxygen therapy ameliorates the symptoms of post-concussion syndrome by inhibiting MMP-9 activity: a randomized controlled trial in Indonesia,Not Accept
+F1000 Research,12-1496 v1,Bala o Hustisya?: A comparative contextual analysis on the representation of extrajudicial killings in selected Filipino narrative films,Not Accept
+F1000 Research,9-121 v1,"Genomic and protein structure modelling analysis depicts the origin and pathogenicity of 2019-nCoV, a new coronavirus which caused a pneumonia outbreak in Wuhan, China",Not Accept
+F1000 Research,10-846 v1,Association of smoking status with hospitalisation for COVID-19 compared with other respiratory viruses a year previous: a case-control study at a single UK National Health Service trust,Not Accept
+F1000 Research,8-669 v1,Thyroid hormonal changes among women with polycystic ovarian syndrome in Baghdad – a case-control study,Not Accept
+F1000 Research,11-1398 v1,"The effect of red yeast rice on delayed union fracture in animal model: a molecular study of IL-6, BMP-2, VEGF, BALP, and N-Mid-OC in fracture healing",Not Accept
+F1000 Research,13-1092 v1,Comparison GDP and conventional CPB impact on metabolism in cardiac center Sardjito general hospital,Not Accept
+F1000 Research,12-1315 v1,Total cholesterol effect after consumption of tomato juice alone and in combination with extra virgin olive oil. A nine-day pilot study in hypercholesterolemic patients,Not Accept
+F1000 Research,12-1063 v1,Complementary and alternative medicine use by Bangladeshi adult patients with diabetes and hypertension: A multicenter study,Not Accept
+F1000 Research,12-375 v1,Doing things: reconstructing hominin cognitive evolution from the archeological record,Not Accept
+F1000 Research,12-197 v1,"Development and implementation of self-supportive intervention on post-traumatic stress symptoms and quality of life among battered wives of Madhya Pradesh, India: A pilot study",Not Accept
+F1000 Research,11-415 v1,"The social isolation enforced by the COVID-19 pandemic reduces the Health-Related Quality of Life score in the adult population of Metropolitan Lima, Peru",Not Accept
+F1000 Research,12-5 v1,Degree of organ damage and inflammatory markers in sepsis mice models inducted by various doses of lipopolysaccharides,Not Accept
+F1000 Research,12-342 v1,Endothelin-1 as predictor of major adverse cardiovascular events in chronic coronary syndrome patients undergoing coronary intervention,Not Accept
+F1000 Research,12-1419 v1,"Relationship between benzene concentration, MDA levels and kidney function in car painting workshops in Surabaya: A cross-sectional observational study",Not Accept
+F1000 Research,10-444 v1,"Molecular Epidemiological Surveillance of CTX-M-15-producing Klebsiella pneumoniae from the patients of a teaching hospital in Sindh, Pakistan.",Not Accept
+F1000 Research,12-280 v1,Improving genomic prediction of rhizomania resistance in sugar beet (Beta vulgarisL.) by implementing epistatic effects and feature selection,Not Accept
+F1000 Research,11-637 v1,"Pharmaceutical advertising and the consumption of over the counter (OTC) medicines in users of the SUPERFAR drugstore in Barrios Altos-Cercado de Lima, 2022.",Not Accept
+F1000 Research,7-1321 v1,The root cause of Duchenne muscular dystrophy is the lack of dystrophin in smooth muscle of blood vessels rather than in skeletal muscle per se,Not Accept
+F1000 Research,12-591 v1,Diabetes Mellitus and quality of life: lower socio-economic status patients in Indian tertiary healthcare – a cross sectional study,Not Accept
+F1000 Research,12-356 v1,Success rate of repeated cycles of induction in labour in a UK clinical setting: A cohort study,Not Accept
+F1000 Research,10-969 v1,Prevalence of oral manifestations in patients with lupus erythematosus in a sample of the Egyptian population: a hospital based cross-sectional study,Not Accept
+F1000 Research,11-579 v1,Usefulness of vaccine boosters for Covid-19 in Italy and in UK and comparison between in intensive care admissions and deaths of vaccinated and unvaccinated patients. Surprises and implications,Not Accept
+F1000 Research,9-102 v1,Effects of ?tamoxifen on the reproductive system of female breast cancer patients: an ultrasound-based cohort study,Not Accept
+F1000 Research,12-184 v1,"Breast cancer related physical, psychological, social and spiritual domains of quality of life among women in Bahrain",Not Accept
+F1000 Research,10-546 v1,Killer immunoglobulin-like receptor (KIR) genes are associated with the risk of episodes of high-level and detectable viremia among HIV controllers,Not Accept
+F1000 Research,10-1243 v1,Reducing the Complexity of Casual Representation in Bayesian Belief Network,Not Accept
+F1000 Research,11-870 v1,Prevalence of Fabry disease in Iraq,Not Accept
+F1000 Research,10-628 v1,Screening for antifolate and artemisinin resistance inPlasmodium falciparumdried-blood spots from three hospitals of Eritrea,Not Accept
+F1000 Research,10-623 v1,"Evaluation of clinical, histology, TNF-α, and collagen expressions on oral ulcer in rats after treatment with areca nut and chrysanthemum oral gel",Not Accept
+F1000 Research,10-1042 v1,"Survival models for right censored breast cancer data: theory, application and comparison",Not Accept
+F1000 Research,8-260 v1,Quantum of fluids in hospitalised patients with dengue fever and the presence of warning signs: a pilot cross-sectional study,Not Accept
+F1000 Research,11-840 v1,"In silicoandin vitroanalysis of THCA synthase gene in MoroccanCannabis sativa, L",Not Accept
+F1000 Research,12-958 v1,Low back pain functional disability and associated factors: A cross-sectional study in Peruvian amateur athletes,Not Accept
+F1000 Research,10-238 v1,How to dismantle modern stressors: does a short trip to simulated Paleolithic conditions in the wild reduce cortisol levels?,Not Accept
+F1000 Research,9-597 v1,Flavor perception of wine is unchanged during commercial flight: a comparative field study,Not Accept
+F1000 Research,11-1455 v1,Japanese international student-athletes’ adjustment experience at the National Collegiate Athletic Association,Not Accept
+F1000 Research,12-1475 v1,Impact of COVID‐19 on Indonesia stock portfolio allocation based on a technical & fundamental approach using a machine learning algorithm,Not Accept
+F1000 Research,4-42 v1,"A double blinded, placebo-controlled pilot study to examine reduction of CD34+/CD117+/CD133+lymphoma progenitor cells and duration of remission induced by neoadjuvant valspodar in dogs with large B-cell lymphoma",Not Accept
+F1000 Research,10-961 v1,A whole genome atlas of 81 Psilocybe genomes as a resource for psilocybin production.,Not Accept
+F1000 Research,11-455 v1,The signifying culture: An intercultural and qualitative analysis of Tiv and Yoruba folktales for moral instruction and character determination in children,Not Accept
+F1000 Research,13-627 v1,"Psychometric properties of an instrument measuring monkeypox knowledge, perception, and beliefs of health threat in health science students in a middle-income country",Not Accept
+F1000 Research,12-843 v1,Implementing a quality improvement initiative for reducing intravenous antihypertensive utilization in the hospital setting: Improving patient outcomes without prolonging hospital stay,Not Accept
+F1000 Research,10-165 v1,Characteristics and long-term outcomes of childhood glaucoma: a retrospective-cohort study,Not Accept
+F1000 Research,7-1349 v1,Rice plants reduce methane emissions in high-emitting paddies,Not Accept
+F1000 Research,14-11 v1,Factors Associated with Progressive Liver Disease in Untreated HBV patients in Tunisia,Not Accept
+F1000 Research,13-415 v1,Knowledge of misconduct amid North-African post-graduate dental students: A cross sectional study,Not Accept
+F1000 Research,7-824 v1,The Texas Conservation Plan has not slowed oil and gas well development in dunes sagebrush lizard habitat,Not Accept
+F1000 Research,7-1514 v1,Investigating the dynamics ofLeishmaniaantigen in the urine of patients with visceral leishmaniasis: a pilot study,Not Accept
+F1000 Research,13-310 v1,Impact of CYP3A4 rs2242480 polymorphisms on Imatinib HPLC determined trough concentration and response in Chronic Myeloid Leukaemia in Pakistani patients,Not Accept
+F1000 Research,11-1285 v1,"The role of IL-6, ferritin, and coagulopathy in Covid-19 clinical progression",Not Accept
+F1000 Research,10-1304 v1,Training strategies for the improvement of NATO Level 2 results for English Functional Level exams in the armed forces,Not Accept
+F1000 Research,11-1564 v1,Predictors of unwillingness or inaccessibility to receive the COVID-19 vaccination among persons with disabilities in Bangladesh,Not Accept
+F1000 Research,11-238 v1,Nomogram to predict changes in semen parameters following clomiphene citrate therapy for males with abnormal semen parameters,Not Accept
+F1000 Research,11-449 v1,Aesthetic development of children,Not Accept
+F1000 Research,11-1168 v1,Prevalence of depression among medical students in River Nile State Universities 2021,Not Accept
+F1000 Research,11-1227 v1,Activity monitoring of stroke patients by physiotherapist and caregivers in a hospital setting: A pilot study,Not Accept
+F1000 Research,7-878 v1,Bibliometrics of the 100 most-cited articles on refugee populations,Not Accept
+F1000 Research,9-163 v1,Surveillance of neonatal herpes in the British Isles 2004-2006,Not Accept
+F1000 Research,11-917 v1,Unmasking the cloak of comorbidities in OSA-association and their severity – a prospective observational study,Not Accept
+F1000 Research,12-312 v1,Investigation of wine fermentation of three-leaf cayratia (Cayratia trifoliaL.) usingSaccharomyces cerevisiae2.1,Not Accept
+F1000 Research,6-1802 v1,Risk perception of medicinal marijuana in medical students from northeast Mexico,Not Accept
+F1000 Research,12-1104 v1,"Non-tuberculous mycobacterium isolations from tuberculosis presumptive cases at the National Tuberculosis Reference Laboratory Kenya, 2018a??2019",Not Accept
+F1000 Research,13-657 v1,The dynamics of financial performance and market performance in the context of Indian banking industry,Not Accept
+F1000 Research,7-606 v1,Absence of toll-like receptor 9 Pro99Leu polymorphism in cervical cancer,Not Accept
+F1000 Research,14-140 v1,Forecastingin vivopharmacokinetics of metformin HCl floating beads using Gastroplus? PBPK,Not Accept
+F1000 Research,7-1899 v1,"The influence of storage condition on nitrite, nitrate and vitamin C levels in vegetables",Not Accept
+F1000 Research,10-875 v1,Alteration in surface roughness?of reciprocating?endodontic instruments,Not Accept
+F1000 Research,7-732 v1,"Measuring the effectiveness of maternal delivery services: A cross-sectional and qualitative study of perinatal mortality in six primary referral hospitals, Kenya",Not Accept
+F1000 Research,11-949 v1,How mission-driven policies challenge traditional research funding systems,Not Accept
+F1000 Research,13-562 v1,Increased biofilm staining after deletion ofsepAin enteroaggregativeE. colistrains is not due to the lack of SepA,Not Accept
+F1000 Research,11-794 v1,Modern approaches to address the concept of territorial division in Islamic jurisprudence,Not Accept
+F1000 Research,12-60 v1,Application of Fuzzy Deep Neural Networks for Covid 19 diagnosis through chest Radiographs,Not Accept
+F1000 Research,4-633 v1,Pre-hospital delay in Vietnamese patients hospitalized with a first acute myocardial infarction: A short report,Not Accept
+F1000 Research,12-1497 v1,Discovery and preliminary validation of a new panel of personalized ovarian cancer biomarkers for individualized detection of recurrence,Not Accept
+F1000 Research,13-1064 v1,The quality of life in Thai senior table tennis players,Not Accept
+F1000 Research,14-252 v1,"Optimizing treatment of lepromatous form of leprosy using ofloxacin on top of standard multi-drug therapy in National Referral Hospital, Jakarta, Indonesia",Not Accept
+F1000 Research,9-652 v1,"Comparative analysis of mechanical complications of emergency versus planned ultrasound-guided internal jugular venous (IJV) cannulation: data from the emergency room of a third-level hospital in Quito, Ecuador",Not Accept
+F1000 Research,6-1875 v1,Identification of predictive cytokine biomarkers of scleroderma via local causal neighborhood methods,Not Accept
+F1000 Research,12-781 v1,"Effects of priming duration and rhizosphere bacteria metabolite concentration on the germinability of cowpea, soybean, sesame, and okra seeds",Not Accept
+F1000 Research,11-1552 v1,"The effects of antiretroviral stockout on primary health care nurses in the Ethekwini and Ilembe districts, KwaZulu-Natal",Not Accept
+F1000 Research,10-1114 v1,Evaluation of electrocardiogram: numerical vs. image data for emotion recognition system,Not Accept
+F1000 Research,12-631 v1,The effect of green mussel (Perna viridis) shells’ hydroxyapatite application on alkaline phosphatase levels in rabbit femur bone defect,Not Accept
+F1000 Research,13-168 v1,A survey of water chemistry used in zebrafish facilities and their effects on early zebrafish development,Not Accept
+F1000 Research,13-60 v1,Standard versus mini amplatz size in patients undergoing pediatric percutaneous nephrolithotomy through 16 years of experience: A retrospective study in single-center experience,Not Accept
+F1000 Research,6-1817 v1,Impact of effective contact rate and post treatment immune status on population tuberculosis infection and disease using a mathematical model,Not Accept
+F1000 Research,8-2108 v1,Nanopore long reads enable the first complete genome assembly of a MalaysianVibrio parahaemolyticusisolate bearing the pVa plasmid associated with acute hepatopancreatic necrosis disease,Not Accept
+F1000 Research,10-645 v1,Preliminary Evidence of HumanPlasmodiumin Domestic Animals from a Malaria-Endemic Region in Indonesia,Not Accept
+F1000 Research,11-255 v1,The effect of bone graft substitute in healing fractures with bone defects through examination of alkaline phosphatase and radiology in the murine model (Rattus norvegicus) Wistar strain,Not Accept
+F1000 Research,14-310 v1,"Efficacy of oral cryotherapy compared to normal saline mouth wash on reducing alkylating drug induced mucositis among cancer patients at selected tertiary care hospital, Bhubaneswar",Not Accept
+F1000 Research,8-35 v1,"Is the public-private mix approach increasing tuberculosis case notification in Azad Jammu and Kashmir, Pakistan? A cross-sectional study",Not Accept
+F1000 Research,11-116 v1,Towards an interprofessional competency-based model in South Africa: A Delphi study,Not Accept
+F1000 Research,9-1099 v1,Investigating the effect of e-cigarette use on quitting smoking in adults aged 25 years or more using the PATH study,Not Accept
+F1000 Research,8-1040 v1,Screening of terpenoids as potential therapeutics againstZaire ebolavirusinfection through pharmacophore-based drug design,Not Accept
+F1000 Research,8-7 v1,Robust and efficient identification of biomarkers from RNA-Seq data using median control chart,Not Accept
+F1000 Research,13-500 v1,"Concomitant Infection ofHelicobacter pyloriand Intestinal Parasites: Burden, Sociodemographic and Clinical Characteristics in Hospitalized Children and Adolescents in Northern Lebanon",Not Accept
+F1000 Research,14-238 v1,Relationship between the perception of oral health and the quality of life of hospital staff,Not Accept
+F1000 Research,14-498 v1,Prevalence and factors associated with anemia in adults in the UAE,Not Accept
+F1000 Research,12-141 v1,Exploring potential strategies to enhance memory and cognition in aging mice,Not Accept
+F1000 Research,10-375 v1,Uropathogens and their antimicrobial susceptibility pattern: A retrospective study in a district level hospital in Western Nepal,Not Accept
+F1000 Research,8-189 v1,Correlation of cervical progesterone levels to plasma progesterone levels in normal pregnancy and preterm labor: A cross-sectional study,Not Accept
+F1000 Research,12-62 v1,Second-line drug resistance markers as proxy indicators of time to sputum culture conversion among second-line drug resistant tuberculosis patients tested in Uganda: A cross-sectional study,Not Accept
+F1000 Research,10-1092 v1,Myofunctional training with negative airway pressure for obstructive sleep apnea: a prospective non-randomized cohort feasibility study,Not Accept
+F1000 Research,12-242 v1,Impact of economic growth on scientific production in Latin America and the Caribbean based on panel data analysis,Not Accept
+F1000 Research,8-614 v1,"The health, economic, and social effects of cannabis use in Thailand",Not Accept
+F1000 Research,13-286 v1,"Optimization of bioethanol production using stress-tolerant yeast strains isolated from household alcoholic beverages (Tella, Tej, and Areke) and molasses (as substrate)",Not Accept
+F1000 Research,11-1333 v1,A Robust image watermarking for copyright protection using Multiresolution Walsh-Hadamard transform and Schur using Differential evolution,Not Accept
+F1000 Research,11-878 v1,The effect of coffee on contralateral suppression of transient evoked otoacoustic emissions,Not Accept
+F1000 Research,9-522 v1,Factors associated with health facility delivery in Kitui County: a cross sectional study,Not Accept
+F1000 Research,11-1560 v1,Until the dawn: everyday experiences of people living with COVID-19 during the pandemic in Thailand,Not Accept
+F1000 Research,11-965 v1,Revisiting kinship in contemporary West African societies: The case of role-relationship,Not Accept
+F1000 Research,10-383 v1,Complications and postoperative ileus in laparoscopic versus open colectomy: A retrospective cohort study,Not Accept
+F1000 Research,8-1037 v1,Developing a Minimum Data Set for a congenital abnormalities surveillance programme in Rwanda – a modified e-Delphi consensus study,Not Accept
+F1000 Research,12-593 v1,Sustainability performance assessment of sago industry supply chain using a multi-criteria adaptive fuzzy inference model,Not Accept
+F1000 Research,11-73 v1,Screening patients with metastatic breast cancer for psychiatric disease: a cross sectional study,Not Accept
+F1000 Research,11-663 v1,Insulin and insulin-like growth factor-I receptors in astrocytes exert different effects on behavior and Alzheimer′s-like pathology,Not Accept
+F1000 Research,8-1619 v1,Optimal price-based control of heterogeneous thermostatically controlled loads under uncertainty using LSTM networks and genetic algorithms,Not Accept
+F1000 Research,7-174 v1,Intraocular pressure elevation precedes a phagocytosis decline in a model of pigmentary glaucoma,Not Accept
+F1000 Research,13-1378 v1,Decoding Investor Sentiments in the Indian Stock Market: A Structural Equation Modelling Approach,Accept
+F1000 Research,10-1034 v1,Do Maya women have the chance to improve their quality of life?,Not Accept
+F1000 Research,8-531 v1,A pilot study on assessing the gap between nurses’ task performances and knowledge pertaining the same with reference to “ I COUGH” initiative- a call for promoting patient ‘care bundle’ assignments in low-income nations,Accept
+F1000 Research,7-1956 v1,Correction of gene model annotations improves isoform abundance estimates: the example of ketohexokinase (Khk),Not Accept
+F1000 Research,12-966 v1,"Community preventive behaviour and perception on the severity of COVID-19 disease in Indonesia, 2021-2022: Structural equation modelling",Not Accept
+F1000 Research,12-341 v1,Central composite design driven optimization of sustainable stability indicating HPLC method for the determination of Tigecycline and greenness assessment,Not Accept
+F1000 Research,9-1174 v1,Neurons with dendrites can perform linearly separable computations with low resolution synaptic weights,Not Accept
+F1000 Research,13-1310 v1,Effect of thermocycling on flexural strength of dental CAD/CAM ceramics of variable thicknesses and structures: an in vitro study,Accept
+F1000 Research,8-177 v1,Biometric and genetic differences in kelabau (Osteochilusspp.) as revealed using cytochrome c oxidase subunit 1,Not Accept
+F1000 Research,13-1274 v1,Hydrodynamic Performance Enhancement of Torpedo-Shaped Underwater Gliders Using Numerical Techniques,Accept
+F1000 Research,13-1388 v1,"Traditional opal mining practice in Ethiopia, challenges and its economic impact on rural households: the case of wollo opal mining",Not Accept
+F1000 Research,12-1150 v1,"Translation, reliability, and validation of the Dutch Safe Use of Mobility Aid Checklist (SUMAC-NL) for walker use in people living with dementia",Not Accept
+F1000 Research,12-210 v1,Fractional spinal anesthesia and systemic hemodynamics in frail elderly hip fracture patients,Not Accept
+F1000 Research,10-1031 v1,Status of self-esteem in medical students at a college in Kathmandu: A descriptive cross-sectional study,Not Accept
+F1000 Research,6-1819 v1,A comparison of spatial heterogeneity with local cluster detection methods for chronic respiratory diseases in Thailand,Not Accept
+F1000 Research,10-1139 v1,Polymer tiles from polyethylene terephthalate (PET) wastes and fly ash: mechanical properties and durability,Not Accept
+F1000 Research,10-338 v1,The impact of Indonesian oil price (CPI) and macroeconomics on investments in the manufacturing sector in Indonesia,Not Accept
+F1000 Research,7-1599 v1,Raising the status of software in research: A survey-based evaluation of the Software Sustainability Institute Fellowship Programme,Not Accept
+F1000 Research,2-195 v1,Kairomonal communication in mice is concentration-dependent with a proportional discrimination threshold,Not Accept
+F1000 Research,10-865 v1,Limitations of care and comorbidities are associated with increased mortality in patients treated with non-invasive ventilation: A retrospective observational study in a single-center ICU.,Not Accept
+F1000 Research,11-61 v1,"Risk of lowering mortality from the improvement of inflammatory markers and disease progression among moderate, severe, and critical COVID-19 patients using anticoagulant : a cross-sectional study from two second referral hospitals in Surabaya, Indonesia",Not Accept
+F1000 Research,10-806 v1,"Comparison of cell size, chlorophyll fluorescence and cadmium (Cd2+) bioaccumulation between wild-type and mutant strains ofChlamydomonas reinhardtiiupon exposure to Cd2+",Not Accept
+F1000 Research,10-625 v1,Essential oil extraction from onion using ethanol and CO2as an extraction fluid mixture,Not Accept
+F1000 Research,11-148 v1,Mutation spectrum analysis ofDMDgene in Indonesian Duchenne and Becker muscular dystrophy patients,Not Accept
+F1000 Research,12-381 v1,The dosage of thiopental as pharmacological cerebral protection during non-shunt carotid endarterectomy: A retrospective study,Not Accept
+F1000 Research,6-2028 v1,"Evaluation ofTrichodermaspp.,PseudomonasfluorescensandBacillus subtilisfor biological control of Ralstonia wilt of tomato",Not Accept
+F1000 Research,14-311 v1,Mitigating retail rice price volatility for sustainable supply chains:?an optimization and regression-based approach,Not Accept
+F1000 Research,11-57 v1,Driving event recognition using machine learning and smartphones,Not Accept
+F1000 Research,10-1102 v1,"Crystal structure ofPseudomonas aeruginosaFabB C161A, a template for structure-based design for new antibiotics",Not Accept
+F1000 Research,10-304 v1,Change in the criteria for hypertension based on a Peruvian population: a study based on the recent American Heart Association/American College of Cardiology guidelines,Not Accept
+F1000 Research,11-1577 v1,"Detection and identification of cyclops in well’s water, Jabal Awliya locality, Khartoum, Sudan 2021",Not Accept
+F1000 Research,10-1136 v1,EMI radiation of power transmission lines in Malaysia,Not Accept
+F1000 Research,10-322 v1,Massive Open Online Course (MOOC) Opportunities in Health Education (HE) in a mandatory social isolation context,Not Accept
+F1000 Research,2-238 v1,Functional characterization ofCandidaalbicansHos2 histone deacetylase,Not Accept
+F1000 Research,9-1059 v1,Predictors of presumptive treatment of uncomplicated malaria among children in private retail outlets in Kenya: mixed effects logistic regression modelling,Not Accept
+F1000 Research,11-224 v1,Association between S-COMT activity and impulsive and premeditated aggression in a population of violent offenders: preliminary results of a cross sectional study,Not Accept
+F1000 Research,11-117 v1,Research Software vs. Research Data II: Protocols for Research Data dissemination and evaluation in the Open Science context,Not Accept
+F1000 Research,8-240 v1,Preliminary assessment of the utilization of durian peel liquid smoke as a natural preservative for mackerel,Not Accept
+F1000 Research,13-187 v1,Risk assessment based on fault tree analysis and analytic hierarchy process in rural areas of Thailand,Not Accept
+F1000 Research,9-599 v1,Eggshell membrane for DNA sexing of the endangered Maleo (Macrocephalon maleo),Not Accept
+F1000 Research,10-856 v1,The cost of business restrictions during the COVID-19 pandemic,Not Accept
+F1000 Research,11-649 v1,Metabolic changes in chronic hepatitis C patients receiving direct acting antivirals,Not Accept
+F1000 Research,10-1306 v1,Perspectives on Open Science and Scholarly Publishing: a Survey Study Focusing on Early Career Researchers in Europe,Not Accept
+F1000 Research,9-1438 v1,Measuring indicators of health system performance for palliative and end-of-life care using health administrative data: a scoping review,Not Accept
+F1000 Research,12-315 v1,Formulation andin vitroevaluation of meloxicam as a self-microemulsifying drug delivery system,Not Accept
+F1000 Research,9-1297 v1,Synthesis and characterization of chitosan nanoparticles ofAchillea millefoliumL. and their activities,Not Accept
+F1000 Research,13-659 v1,Marital Bargaining and Assortative Mating on Fertility Preference : Evidence based on Cross-sectional Data in China,Not Accept
+F1000 Research,13-313 v1,"Development, validity and reliability of the systematic screening for handwriting difficulties tool",Not Accept
+F1000 Research,13-1521 v1,Isolation and characterization of a novel bacteriophage as a biological control agent against multidrug resistantEscherichia coliin compost and agricultural irrigation water,Not Accept
+F1000 Research,5-317 v1,Autocrine and paracrine Wingless signalling in theDrosophilamidgut by both continuous gradient and asynchronous bursts ofwinglessexpression,Not Accept
+F1000 Research,4-927 v1,"Colonoscopy in patients with inflammatory bowel disease: self-reported experience, understanding, anxieties and tolerance of the procedure",Not Accept
+F1000 Research,11-218 v1,Eye image effect in the context of pedestrian safety: a French questionnaire study,Not Accept
+F1000 Research,8-1623 v1,Effects of self-experimentation during practical classes on student learning,Not Accept
+F1000 Research,10-1195 v1,"Acedia, loneliness, and the mandatory celibacy of Catholic parish clergy:?a?theological-sociological?exploratory?analysis",Not Accept
+F1000 Research,12-93 v1,Computer-aided drug design approaches applied to?screen natural product’s structural analogs targeting arginase in Leishmania spp,Not Accept
+F1000 Research,12-543 v1,Youth political participation and digital movement in Indonesia: the case of #ReformasiDikorupsi and #TolakOmnibusLaw,Not Accept
+F1000 Research,6-1447 v1,An analysis of characteristics of post-authorisation studies registered on the ENCePP EU PAS Register,Not Accept
+F1000 Research,12-1381 v1,Adapting to a New Normal: Peruvian University Faculty’s Experiences with Techno-Stress Post-COVID-19,Not Accept
+F1000 Research,9-1394 v1,Evaluation of possible biological control ofFusariumconcentricumsp. using plant extracts and antagonistic species of microbesin vitro,Not Accept
+F1000 Research,9-1367 v1,Analysis of environmental migrants and their mental health in strengthening health systems,Not Accept
+F1000 Research,7-425 v1,Factors influencing the decision to commit violence in Thai male juvenile offenders: A phenomenological study,Not Accept
+F1000 Research,10-1165 v1,Pattern changes of cutaneous dermatoses among Iraqi women preceding and during the COVID-19 pandemic,Not Accept
+F1000 Research,11-223 v1,Emvolio - A battery operated portable refrigerator preserves biochemical and haematological integrity of biological samples in preclinical studies,Not Accept
+F1000 Research,12-161 v1,Non-emergency medical transportation practice in Shanghai,Not Accept
+F1000 Research,13-183 v1,Presentations and Incidence of Ocular Injuries Caused by Motorcycle Accidents in Iraq,Not Accept
+F1000 Research,13-1369 v1,Financial inclusion and stability in Ethiopia using bank-level data: A two-step system GMM estimation,Not Accept
+F1000 Research,7-713 v1,HIV treatment and monitoring patterns in routine practice: a multi-country retrospective chart review of patient care,Not Accept
+F1000 Research,10-516 v1,The combination of ADSCs and 10% PRP increases Rb protein expression on senescent human dermal fibroblasts,Not Accept
+F1000 Research,8-322 v1,Impact of pathogenic mutations of the GLUT1 glucose transporter on solute carrier dynamics using ComDYN enhanced sampling,Not Accept
+F1000 Research,13-98 v1,Metabolomic characterization of human glioblastomas and patient plasma: a pilot study,Not Accept
+F1000 Research,10-905 v1,Effects of human capital and fund characteristics on mutual fund performance in Malaysia,Not Accept
+F1000 Research,11-1134 v1,Higher amyloid is associated with greater loneliness among cognitively normal older adults during the COVID-19 pandemic,Not Accept
+F1000 Research,13-1001 v1,Strategic Lead Generation and Competitive Positioning for Bid Writing Consultancy Firms,Not Accept
+F1000 Research,10-1017 v1,Modelling mode I failure at crack tip with verifications using digital image correlation,Not Accept
+F1000 Research,6-100 v1,Comprehensive comparison of Pacific Biosciences and Oxford Nanopore Technologies and their applications to transcriptome analysis,Not Accept
+F1000 Research,11-1561 v1,"To evaluate and compare the effect of 17% EDTA, 10% citric acid, 7% maleic acid on the dentinal tubule penetration depth of bio ceramic root canal sealer using confocal laser scanning microscopy: anin vitrostudy",Not Accept
+F1000 Research,2-282 v1,Quality parameters for a multimodal EEG/EMG/kinematic brain-computer interface (BCI) aiming to suppress neurological tremor in upper limbs,Not Accept
+F1000 Research,7-399 v1,The beta-adrenergic agonist zilpaterol hydrochloride may predispose feedlot cattle to cardiac remodeling and dysfunction,Not Accept
+F1000 Research,8-168 v1,Apoptosis induction on human breast cancer T47D cell line by extracts ofAncorinasp.,Not Accept
+F1000 Research,11-513 v1,Current practices of physiotherapists in Switzerland regarding fall risk-assessment for community-dwelling older adults: A national cross-sectional survey,Not Accept
+F1000 Research,11-334 v1,COVID-19 vaccination hesitancy among Iraqi general population between beliefs and barriers: An observational study,Not Accept
+F1000 Research,13-262 v1,Socio-demographic analysis of destination selection factors for Himalayan Hill destinations,Not Accept
+F1000 Research,10-173 v1,Development of a simple and valid nutrition screening tool for pediatric hospitalized patients with acute illness,Accept
+F1000 Research,10-824 v1,Knowledge of infection?prevention and?control practices among health care workers caring for patients with suspected or confirmed COVID-19: a cross-sectional study,Not Accept
+F1000 Research,7-1798 v1,Anti-hypercholesterolemic effect ofZingiber montanumextract,Not Accept
+F1000 Research,13-1062 v1,Neurodiversity in Saudi Arabia: Towards quality education and reduced inequalities,Accept
+F1000 Research,14-318 v1,Fostering open science and responsible research practices: A pre-post study,Accept
+F1000 Research,13-497 v1,Acute Kidney Injury Complicating Critical Forms of COVID-19: risk Factors and Prognostic Impact,Accept
+F1000 Research,1-10 v1,Murine Tim-1 is excluded from the immunological synapse,Not Accept
+F1000 Research,12-416 v1,Dietary knowledge assessment among the patients with type 2 diabetes in Madinah: A cross-sectional study,Not Accept
+F1000 Research,8-1682 v1,A survey exploring biomedical editors’ perceptions of editorial interventions to improve adherence to reporting guidelines,Accept
+F1000 Research,12-805 v1,Reimaging study in the management of blunt abdominal trauma in children: a low income country single center experience,Not Accept
+F1000 Research,13-1073 v1,A novel hybrid genetic algorithm and Nelder-Mead approach and it’s application for parameter estimation,Accept
+F1000 Research,10-987 v1,Integrating augmented reality technology in education: vector personal computer augmented reality,Accept
+F1000 Research,5-1477 v1,Electronic medical records in humanitarian emergencies – the development of an Ebola clinical information and patient management system,Accept
+F1000 Research,12-1567 v1,Clinical parameters as predictors for sperm retrieval success in azoospermia: experience from Indonesia,Not Accept
+F1000 Research,13-1307 v1,Terminal efficiency of Peruvian university students in the second specialty programs of a dental school over seven years,Not Accept
+F1000 Research,10-382 v1,Patient perspectives on home-based rehabilitation exercise and general physical activity after total hip arthroplasty: A qualitative study (PHETHAS-2),Accept
+F1000 Research,8-960 v1,"A genome-wide scan of cleft lip triads identifies parent-of-origin interaction effects betweenANK3and maternal smoking, and betweenARHGEF10and alcohol consumption",Not Accept
+F1000 Research,13-71 v1,"Mapping the Nordic Research Landscape for the period 2016-2020: a comprehensive study of research outcomes, collaborations, and impact",Accept
+F1000 Research,5-2765 v1,Early embryo mortality in natural human reproduction: What the data say,Accept
+F1000 Research,8-613 v1,Mutation profiling of anaplastic ependymoma grade III by Ion Proton next generation DNA sequencing,Not Accept
+F1000 Research,8-1904 v1,Making the invisible visible: the availability and desirability of adherence data in routine CF care– findings from a national questionnaire survey,Not Accept
+F1000 Research,2-155 v1,"Prevalence of antibiotic-resistantE. coliin retail chicken: comparing conventional, organic, kosher, and raised without antibiotics",Accept
+F1000 Research,7-1951 v1,"Comparison of tillage costs?among eight paddy farm regions?in East Kalimantan, Indonesia",Not Accept
+F1000 Research,11-111 v1,A quantitative study exploring?the?acceptance of the?eHealth?model for?mental?wellness among?digital workers,Not Accept
+F1000 Research,13-401 v1,Approaches for sustainable professional skill development for vocational education students in Thailand,Accept
+F1000 Research,12-749 v1,"Receptor-Based Pharmacophore Modelling of a series of ligands used as inhibitors of the SARS-CoV-2 virus by complementary theoretical approaches, molecular docking, and reactivity descriptors.",Accept
+F1000 Research,14-469 v1,Enhancing vehicle performance through the application of airfoils as spoilers with movable trailing edge,Not Accept
+F1000 Research,8-672 v1,The impact of physical activity to the child’s quality of life: a bibliometric study,Accept
+F1000 Research,7-1489 v1,E-cadherin expression pattern during zebrafish embryonic epidermis development,Accept
+F1000 Research,5-1746 v1,Effect of gestational diabetes mellitus on maternal thyroid function and body mass index,Not Accept
+F1000 Research,11-70 v1,K-nearest-neighbor algorithm to predict the survival time and classification of various stages of oral cancer: a machine learning approach,Not Accept
+F1000 Research,9-1032 v1,"A cross-sectional observational study investigating the association between sedges (swamp grasses, Cyperaceae) and the prevalence of immature malaria vectors in aquatic habitats along the shore of Lake Victoria, western Kenya",Not Accept
+F1000 Research,10-1287 v1,The “Rotten”?matter in?A Farewell to Arms: An Ecological Gothic?reading,Accept
+F1000 Research,9-1449 v1,"Classification of small ruminant lentivirus subtype A2, subgroups 1 and 2 based on whole genome comparisons and complex recombination patterns",Accept
+F1000 Research,9-179 v1,The Norwegian public’s ability to assess treatment claims: results of a cross-sectional study of critical health literacy,Accept
+F1000 Research,12-1347 v1,A novel homomorphic polynomial public key encapsulation algorithm,Not Accept
+F1000 Research,7-687 v1,"Prevalence of intestinal parasites among food handlers attending public health laboratories in Khartoum State, Sudan",Not Accept
+F1000 Research,5-1539 v1,Evaluation of unique identifiers used as keys to match identical publications in Pure and SciVal – a case study from health science,Accept
+F1000 Research,8-705 v1,Exploring the optimal duration of video recording in a post-discharge eLearning platform for cardiac patients,Not Accept
+F1000 Research,12-314 v1,Virtual screening for chemical analogues similar to phytochemicals that inhibit aldose reductase in the development of diabetic microvascular complications,Not Accept
+F1000 Research,10-354 v1,Horizontal?transfer and?evolution of?wall?teichoic?acid?gene?cassettes inBacillus subtilis,Accept
+F1000 Research,6-1531 v1,Renal impairment in stroke patients: A comparison between the haemorrhagic and ischemic variants,Accept
+F1000 Research,12-153 v1,Oncofertility awareness among primary care physicians in India,Accept
+F1000 Research,10-563 v1,Factors Associated with National Health Insurance Coverage in Indonesia,Not Accept
+F1000 Research,10-901 v1,Improving the data access control using blockchain for healthcare domain,Not Accept
+F1000 Research,13-865 v1,Approaches towards pragmatic language assessment in Indian pre-schoolers: A survey among speech-language pathologists,Accept
+F1000 Research,13-1333 v1,"Incentives in prescribing, dispensing and pharmaceutical spending: A scientometric mapping.",Not Accept
+F1000 Research,12-949 v1,Indocyanine green based antimicrobial photodynamic therapy as an adjunct to non-surgical periodontal treatment in periodontal maintenance patients: a clinico-microbiological study,Accept
+F1000 Research,7-120 v1,City-based action to reduce harmful alcohol use: review of reviews,Not Accept
+F1000 Research,9-732 v1,Investigating a novel multiplex proteomics technology for detection of changes in serum protein concentrations that may correlate to tumor burden,Not Accept
+F1000 Research,13-833 v1,Assessing hard and loose “endpoints”: comparison of patient and expert Bristol Stool Scale scoring of 2280 fecal samples,Not Accept
+F1000 Research,9-1157 v1,Molecular docking?analysis of selected phytochemicals on two?SARS-CoV-2 targets,Not Accept
+F1000 Research,5-683 v1,The effects of an editor serving as one of the reviewers during the peer-review process,Accept
+F1000 Research,10-184 v1,Quadriceps muscle power and optimal shortening velocity are inversely related to angiotensin converting enzyme activity in older men,Not Accept
+F1000 Research,2-76 v1,Drosophilaimmune priming againstPseudomonas aeruginosais short-lasting and depends on cellular and humoral immunity,Accept
+F1000 Research,11-625 v1,Grammatical awareness and language performance: examining gendered differences among Saudi EFL (English as a foreign language) learners,Not Accept
+F1000 Research,7-1297 v1,Comparison of clustering tools in R for medium-sized 10x Genomics single-cell RNA-sequencing data,Accept
+F1000 Research,11-1431 v1,A cross-sectional survey among parents to report challenges and barriers in the administration of medicines to children in United Arab Emirates,Not Accept
+F1000 Research,2-210 v1,"Density but not climate affects the population growth rate of guanacos (Lama guanicoe) (Artiodactyla, Camelidae)",Accept
+F1000 Research,8-845 v1,Assessment of cardiovascular risk in post-menopausal women in Ghana,Not Accept
+F1000 Research,13-458 v1,How the COVID-19 pandemic changed stakeholder engagement processes in sustainability research in the long-term,Accept
+F1000 Research,8-313 v1,In silicodocking analysis of CCL28 (C-C motif chemokine ligand 28) and astragalin as the potential inhibitor of rheumatoid arthritis,Not Accept
+F1000 Research,7-208 v1,"Cross sectional study to determine chloroquine resistance amongPlasmodium falciparumclinical isolates from Khartoum, Sudan",Accept
+F1000 Research,11-683 v1,"A cross-sectional study of Malaysian low-income drug addict wives: Relationship between family impact, coping and mental wellbeing",Not Accept
+F1000 Research,8-162 v1,MUC1 and E-cadherin immunohistochemistry of endometrium cannot predict the outcome ofin vitrofertilization: A case-control study,Not Accept
+F1000 Research,12-679 v1,What is the visual behaviour and attentional effort of football players in different positions during a real 11v11 game? A pilot study,Not Accept
+F1000 Research,9-446 v1,"Association between categorization of emotionally-charged and neutral visual scenes and parameters of event-related potentials in carriers of different COMT, HTR2A, BDNF gene genotypes",Not Accept
+F1000 Research,13-47 v1,"Pregnant women's adherence to COVID-19 prevention practice and associated factors in Jinka Town, South Omo Zone, Southern Ethiopia, a community based cross-sectional study",Not Accept
+F1000 Research,13-1375 v1,Professional development for Indonesian elementary school teachers: Increased competency and sustainable teacher development programs,Not Accept
+F1000 Research,3-165 v1,Effect of anesthesia level on murine cardiac function,Not Accept
+F1000 Research,12-774 v1,"Demographic status and training needs of aesthetic plastic surgeons in government and private hospitals: evidence from Guangdong, China",Not Accept
+F1000 Research,12-1377 v1,Epidemiology of maxillofacial injuries during monsoon and non-monsoon season in India: a data-based retrospective study from a tertiary care dental teaching hospital,Not Accept
+F1000 Research,12-1522 v1,Effect of 8 weeks badminton session on cardiovascular and neuromuscular functions among older adults in United Arab Emirates: a quasi-experimental study,Accept
+F1000 Research,12-822 v1,Structural and functional abnormalities of the tongue: An epidemiological study from a tertiary care center in India,Not Accept
+F1000 Research,4-1422 v1,Cannabismicrobiome sequencing reveals several mycotoxic fungi native to dispensary gradeCannabisflowers,Not Accept
+F1000 Research,13-641 v1,Assessing the Predictive Power of Self-Care and Psychological Flow on Occupational Stress in Nurses,Accept
+F1000 Research,10-1103 v1,The legal implications of prenatal diagnosis in Malaysia,Accept
+F1000 Research,3-34 v1,Genetic and environmental determinants of insect herbivore community structure in aBetula pendulapopulation,Accept
+F1000 Research,4-56 v1,In vitroretention of a new thermoplastic titratable mandibular advancement device,Accept
+F1000 Research,11-689 v1,"Single blind, randomized study comparing clinical equivalence of Trusilk?and Mersilk?silk sutures for mucosal closure following surgical removal of mesioangular impacted mandibular third molar",Accept
+F1000 Research,9-449 v1,Differential dynamics of early stages of platelet adhesion and spreading on collagen IV- and fibrinogen-coated surfaces,Accept
+F1000 Research,9-337 v1,Predicting response and toxicity to PD-1 inhibition using serum autoantibodies identified from immuno-mass spectrometry,Accept
+F1000 Research,6-1650 v1,Treatment of chronic telogen effluvium with oral minoxidil: A retrospective study,Accept
+F1000 Research,9-579 v1,Notified dengue deaths in Myanmar (2017-18): profile and diagnosis delays,Accept
+F1000 Research,8-1860 v1,Delayed administration of recombinant plasma gelsolin improves survival in a murine model of severe influenza,Accept
+F1000 Research,2-232 v1,Prism adaptation does not alter object-based attention in healthy participants,Accept
+F1000 Research,12-353 v1,"Fixed dose combination of low dose pregabalin and duloxetine, or pregabalin monotherapy for neuropathic pain: A double-blind, randomized, parallel-group study",Accept
+F1000 Research,1-3 v1,Low budget analysis of Direct-To-Consumer genomic testing familial data,Accept
+F1000 Research,2-205 v1,Seizure evoked regulation of LIM-HD genes and co-factors in the postnatal and adult hippocampus,Accept
+F1000 Research,3-294 v1,Characterization of the truncated hemoglobin THB1 from protein extracts ofChlamydomonas reinhardtii,Accept
+F1000 Research,12-1197 v1,Prospective effect of linkers type on the anticancer activity of pemetrexed-monoclonal antibody (atezolizumab) conjugates,Accept
+F1000 Research,9-1103 v1,"Taxono-genomics description ofOlsenella lakotiaSW165Tsp. nov., a new anaerobic bacterium isolated from the cecum of feral chicken",Accept
+F1000 Research,5-2742 v1,Peripheral refraction with different designs of progressive soft contact lenses in myopes,Accept
+F1000 Research,12-1020 v1,"The innovative dimension of the research training programmes under H2020-MSCA-ITN: a methodological approach to track, measure and analyse innovative aspects and provide policy-feedback conclusions.",Accept
+F1000 Research,3-67 v1,Evidence from molecular dynamics simulations of conformational preorganization in the ribonuclease H active site,Accept
+F1000 Research,6-1285 v1,Exploring differential evolution for inverse QSAR analysis,Accept
+F1000 Research,10-311 v1,Thoughts on the potential to compensate a hearing loss in noise,Accept
+F1000 Research,12-1077 v1,Are circadian amplitudes and periods correlated? A new twist in the story,Accept
+F1000 Research,7-45 v1,Incorporating health workers’ perspectives into a WHO guideline on personal protective equipment developed during an Ebola virus disease outbreak,Accept
+F1000 Research,5-1150 v1,Computational analysis of perturbations in the post-fusion Dengue virus envelope protein highlights known epitopes and conserved residues in the Zika virus,Accept
+F1000 Research,7-318 v1,Loss of Zbtb32 in NOD mice does not significantly alter T cell responses.,Accept
+F1000 Research,5-762 v1,Combined analysis of trabectome and phaco-trabectome outcomes by glaucoma severity,Accept
+F1000 Research,7-683 v1,"Reproductive performance of asian catfish (Hemibagrus wyckiiBleeker, 1858), a candidate species for aquaculture",Accept
+F1000 Research,13-544 v1,Exploring the acceptance of robotic assisted surgery among the Indian population: An empirical investigation,Accept
+F1000 Research,12-187 v1,Researchers on research integrity: a survey of European and American researchers,Accept
+F1000 Research,7-178 v1,Extended pharmacological miosis is superfluous after glaucoma angle surgery: A retrospective study,Accept
+F1000 Research,3-102 v1,Transient acid treatment cannot induce neonatal somatic cells to become pluripotent stem cells,Accept
+F1000 Research,7-1189 v1,Androgen-dependent alternative mRNA isoform expression in prostate cancer cells,Accept
+F1000 Research,4-891 v1,Repository of mutations from Oman: The entry point to a national mutation database,Accept
+F1000 Research,10-60 v1,Local adaptation in populations ofMycobacterium tuberculosisendemic to the Indian Ocean Rim,Accept
+F1000 Research,4-1480 v1,Pilot experience with opebacan/rBPI21in myeloablative hematopoietic cell transplantation,Accept
+F1000 Research,14-347 v1,Skill and Strategy: How Managerial Ability Drives Working Capital Efficiency,Accept
+F1000 Research,7-275 v1,"Significance of intra-operative blood pressure data resolution: A retrospective, observational study",Accept
+F1000 Research,12-1337 v1,On solving system of differential-algebraic equations using adomian decomposition method,Accept
+F1000 Research,7-238 v1,Successful CRISPR/Cas9 mediated homologous recombination in a chicken cell line,Accept
+F1000 Research,5-721 v1,Uptake of dietary milk miRNAs by adult humans: a validation study,Accept
+F1000 Research,14-341 v1,Hybrid optimization technique for matrix chain multiplication using Strassen’s algorithm,Accept
+F1000 Research,13-821 v1,Sustainable Digital Transformation: Its Impact on Perceived Value and Adoption Intention of Industry 4.0 in Moderating Effects of Uncertainty Avoidance,Accept
+F1000 Research,5-1551 v1,Targeted pharmacotherapy after somatic cancer mutation screening,Accept
+F1000 Research,7-875 v1,The nociception level index (NOL) response to intubation and incision in patients undergoing video-assisted thoracoscopic surgery (VATS) with and without thoracic epidural analgesia. A pilot study.,Accept
+F1000 Research,5-2931 v1,Lightning Injury is a disaster in Bangladesh? - Exploring its magnitude and public health needs,Accept
+F1000 Research,7-1151 v1,"Extraction, purification, and activity of protease from the leaves ofMoringa oleifera",Accept
+F1000 Research,7-302 v1,Virus-like particles and enterovirus antigen found in the brainstem neurons of Parkinson’s disease,Accept
+F1000 Research,8-94 v1,"Triglycerides, independent of Ferriman Gallwey Score, is a main determinant of free testosterone index in PCOS",Accept
+F1000 Research,3-121 v1,Yeast Augmented Network Analysis (YANA): a new systems approach to identify therapeutic targets for human genetic diseases,Accept
+F1000 Research,11-666 v1,Teledentistry: a new oral care delivery tool among Indian dental professionals – a questionnaire study,Accept
+F1000 Research,13-540 v1,Length-weight relationship and condition factor of Nile tilapia (Oreochromis niloticus) fed diets supplemented with guava and star gooseberry leaf extract,Accept
+F1000 Research,9-770 v1,Anti-c-myccholesterol based lipoplexes as onco-nanotherapeutic agentsin vitro,Accept
+F1000 Research,13-427 v1,"High Levels of Soluble P-selectin, Neutrophil Extracellular Traps, and Myeloperoxidase as Risk Factor of Deep Vein Thrombosis in Malignancy Patients Receiving Platinum-Based Chemotherapy",Accept
+F1000 Research,5-2417 v1,Maternal complications in a geographically challenging and hard to reach district of Bangladesh: a qualitative study,Accept
+F1000 Research,9-1079 v1,"Assessment of the phytochemical, antioxidant and antibacterial activities ofHeteromorpha arborescens(Spreng.) Cham & Schltdl. leaf extracts",Accept
+F1000 Research,2-188 v1,Thousands of exon skipping events differentiate among splicing patterns in sixteen human tissues,Accept
+F1000 Research,4-93 v1,Blockade or deletion of transient receptor potential vanilloid 4 (TRPV4) is not protective in a murine model of sepsis,Accept
+F1000 Research,11-1118 v1,Experimental study and machine learning model to predict formability of magnesium alloy sheet,Accept
+F1000 Research,7-1167 v1,Utilization of full postnatal care services among rural Myanmar women and its determinants: a cross-sectional study,Accept
+F1000 Research,11-1226 v1,Impact of a pulmonary rehabilitation program on social disadvantage and physical activity data of postCOVID19 patients: A North-African pilot study,Accept
+F1000 Research,2-279 v1,Prmt7 is dispensable in tissue culture models for adipogenic differentiation,Accept
+F1000 Research,9-1142 v1,Population structure ofSalmonella entericaserotype Mbandaka reveals similar virulence potential irrespective of source and phylogenomic stratification,Accept
+F1000 Research,12-180 v1,"Impact of multiple different high-fat diets on metabolism, inflammatory markers, dysbiosis, and liver histology: study on NASH rat model induced diet",Accept
+F1000 Research,10-929 v1,Impact of?ascorbic acid?in?reducing?the incidence of?vancomycin associated nephrotoxicity?in critically ill patients: A preliminary?randomized?controlled?trial,Accept
+F1000 Research,12-1134 v1,The relationship of perceived discrimination in healthcare and future falls among community-dwelling older persons from an English longitudinal cohort,Accept
+F1000 Research,11-1363 v1,Online learning?during the COVID-19 pandemic: A qualitative study among final year medical students at the University of Zambia,Accept
+F1000 Research,3-132 v1,Novel somatic single nucleotide variants within the RNA binding protein hnRNP A1 in multiple sclerosis patients,Accept
+F1000 Research,6-1505 v1,Towards a systematic assessment of assay interference: Identification of extensively tested compounds with high assay promiscuity,Accept
+F1000 Research,2-173 v1,Regulation of CYP3A genes by glucocorticoids in human lung cells,Accept
+F1000 Research,4-99 v1,Linking patient outcome to high throughput protein expression data identifies novel regulators of colorectal adenocarcinoma aggressiveness,Accept
+F1000 Research,12-1060 v1,An innovative medical waste management system in a smart city using XAI and vehicle routing optimization,Accept
+F1000 Research,4-156 v1,1-Octen-3-ol – the attractant that repels,Accept
+F1000 Research,4-1442 v1,"The representation of scientific research in the national curriculum and secondary school pupils’ perceptions of research, its function, usefulness and value to their lives",Accept
+F1000 Research,13-578 v1,Effectiveness of vestibular rehabilitation therapy and yoga in the management of chronic peripheral vertigo: A randomized controlled trial,Accept
+F1000 Research,3-125 v1,Vitellogeninfamily gene expression does not increaseDrosophilalifespan or fecundity,Accept
+F1000 Research,11-215 v1,Tolerability of COVID-19 mRNA vaccines in patients with postural tachycardia syndrome: a cross-sectional study,Accept
+F1000 Research,10-917 v1,"Preventive effect ofNigella sativaon M1/M2 ratio, reducing risk of endothelial dysfunction in cigarette smoked Wistars",Accept
+F1000 Research,9-767 v1,Isolation and characterization of a novelSphingobium yanoikuyaestrain variant that uses biohazardous saturated hydrocarbons and aromatic compounds as sole carbon sources,Accept
+F1000 Research,8-962 v1,Accumulation Bias in meta-analysis: the need to considertimein error control,Accept
+F1000 Research,4-1188 v1,Feeling the future: A meta-analysis of 90 experiments on?the anomalous anticipation of random future events,Accept
+F1000 Research,12-1128 v1,The discourse of organizational resilience before and after the global pandemic,Accept
+SciPost Physics,2002.06307v2,Uncertainties associated with GAN-generated datasets in high energy physics,"SciPost Phys. 12, 104 (2022)"
+SciPost Physics,2401.13162v1,Choose Your Diffusion: Efficient and flexible ways to accelerate the diffusion model in fast high energy physics simulation,"SciPost Phys. 18, 195 (2025)"
+SciPost Physics,scipost_202408_00018v1,ALPs and HNLs at LHC and Muon Colliders: Uncovering New Couplings and Signals,"SciPost Phys. 18, 084 (2025)"
+SciPost Physics,scipost_202408_00005v1,Yukawa-Lorentz symmetry of interacting non-Hermitian birefringent Dirac fermions,"SciPost Phys. 18, 073 (2025)"
+SciPost Physics,scipost_202406_00021v1,Probing valley phenomena with gate-defined valley splitters,"SciPost Phys. 18, 062 (2025)"
+SciPost Physics,scipost_202406_00046v1,Replica symmetry breaking in spin glasses in the replica-free Keldysh formalism,"SciPost Phys. 17, 160 (2024)"
+SciPost Physics,scipost_202310_00002v1,Lack of near-sightedness principle in non-Hermitian systems,"SciPost Phys. 17, 153 (2024)"
+SciPost Physics,scipost_202312_00054v1,Josephson current through the SYK model,"SciPost Phys. 17, 120 (2024)"
+SciPost Physics,scipost_202301_00021v1,Topological dynamics of adiabatic cat states,"SciPost Phys. 17, 112 (2024)"
+SciPost Physics,scipost_202307_00041v1,Gaussian state approximation of quantum many-body scars,"SciPost Phys. 17, 055 (2024)"
+SciPost Physics,scipost_202401_00008v1,Non-Chiral Vertex Operator Algebra Associated To Lorentzian Lattices And Narain CFTs,"SciPost Phys. 17, 047 (2024)"
+SciPost Physics,2309.05691v1,Robust extended states in Anderson model on partially disordered random regular graphs,"SciPost Phys. 16, 106 (2024)"
+SciPost Physics,2210.08380v2,Suppression of scattering from slow to fast subsystems and application to resonantly Floquet-driven impurities in strongly interacting systems,"SciPost Phys. 16, 005 (2024)"
+SciPost Physics,2305.04259v1,Ownerless island and partial entanglement entropy in island phases,"SciPost Phys. 15, 227 (2023)"
+SciPost Physics,2111.12959v1,Quantized Berry winding from an emergent $\mathcal{PT}$ symmetry,"SciPost Phys. 15, 129 (2023)"
+SciPost Physics,scipost_202004_00046v1,Three-dimensional sculpting of laser beams,"SciPost Phys. 15, 034 (2023)"
+SciPost Physics,scipost_202207_00020v1,Characterizing (non-)Markovianity through Fisher Information,"SciPost Phys. 15, 014 (2023)"
+SciPost Physics,2108.07327v1,Delocalized states in three-terminal superconductor-semiconductor nanowire devices,"SciPost Phys. 15, 005 (2023)"
+SciPost Physics,2207.03436v1,Cavity Induced Collective Behavior in the Polaritonic Ground State,"SciPost Phys. 14, 167 (2023)"
+SciPost Physics,2208.00450v1,Parameter-Parallel Distributed Variational Quantum Algorithm,"SciPost Phys. 14, 132 (2023)"
+SciPost Physics,2204.01443v2,Toward Density Functional Theory on Quantum Computers?,"SciPost Phys. 14, 055 (2023)"
+SciPost Physics,2110.04778v1,A proposal to extract and enhance four-Majorana interactions in hybrid nanowires,"SciPost Phys. 13, 120 (2022)"
+SciPost Physics,2110.03694v2,Higgs decays to two leptons and a photon beyond leading order in the SMEFT,"SciPost Phys. 13, 112 (2022)"
+SciPost Physics,scipost_202203_00022v1,Effects of Hawking evaporation on PBH distributions,"SciPost Phys. 13, 100 (2022)"
+SciPost Physics,2107.14637v2,Conformal bootstrap bounds for the $U(1)$ Dirac spin liquid and $N=7$ Stiefel liquid,"SciPost Phys. 13, 014 (2022)"
+SciPost Physics,scipost_202110_00032v1,Probing the Particle Spectrum of Nature with Evaporating Black Holes,"SciPost Phys. 12, 150 (2022)"
+SciPost Physics,scipost_202105_00027v1,NISQ Algorithm for Hamiltonian Simulation via Truncated Taylor Series,"SciPost Phys. 12, 122 (2022)"
+SciPost Physics,scipost_202106_00001v1,Thermodynamic limit and boundary energy of the spin-1 Heisenberg chain with non-diagonal boundary fields,"SciPost Phys. 12, 071 (2022)"
+SciPost Physics,1904.03627v3,Non-Markovian noise that cannot be dynamically decoupled by periodic spin echo pulses,"SciPost Phys. 11, 027 (2021)"
+SciPost Physics,1904.09094v1,Schur sector of Argyres-Douglas theory and $W$-algebra,"SciPost Phys. 10, 080 (2021)"
+SciPost Physics,2010.03077v1,Instabilities of quantum critical metals in the limit $N_f\rightarrow0$,"SciPost Phys. 10, 067 (2021)"
+SciPost Physics,2006.08639v1,Casting a graph net to catch dark showers,"SciPost Phys. 10, 046 (2021)"
+SciPost Physics,2004.00128v1,Higher spin partition functions via the quasinormal mode method in de Sitter quantum gravity,"SciPost Phys. 9, 039 (2020)"
+SciPost Physics,1910.13802v1,The friction of tilted skates on ice,"SciPost Phys. 8, 059 (2020)"
+SciPost Physics,1904.03233v2,Number-resolved imaging of $^{88}$Sr atoms in a long working distance optical tweezer,"SciPost Phys. 8, 038 (2020)"
+SciPost Physics,1906.01312v1,Novel attractive pairing interaction in strongly correlated superconductors,"SciPost Phys. 7, 078 (2019)"
+SciPost Physics,1710.09761v2,Quenching the Kitaev honeycomb model,"SciPost Phys. 7, 071 (2019)"
+SciPost Physics,1809.07120v4,"From ""Weak"" to ""Strong"" Hole Confinement in a Mott Insulator","SciPost Phys. 7, 066 (2019)"
+SciPost Physics,1904.06220v1,Investigating the roots of the nonlinear Luttinger liquid phenomenology,"SciPost Phys. 7, 047 (2019)"
+SciPost Physics,scipost_201905_00004v1,Gauged Sigma Models and Magnetic Skyrmions,"SciPost Phys. 7, 030 (2019)"
+SciPost Physics,1801.00346v3,Quantum Bose-Fermi droplets,"SciPost Phys. 6, 079 (2019)"
+SciPost Physics,1812.07587v1,The Gauge-Higgs Legacy of the LHC Run II,"SciPost Phys. 6, 064 (2019)"
+SciPost Physics,1802.05697v2,Non-equilibrium quantum transport in presence of a defect: the non-interacting case,"SciPost Phys. 6, 004 (2019)"
+SciPost Physics,1707.08966v2,Deep-learned Top Tagging with a Lorentz Layer,"SciPost Phys. 5, 028 (2018)"
+SciPost Physics,1711.02967v1,Universal scaling of quench-induced correlations in a one-dimensional channel at finite temperature,"SciPost Phys. 4, 023 (2018)"
+SciPost Physics,1705.08141v2,Drude Weight for the Lieb-Liniger Bose Gas,"SciPost Phys. 3, 039 (2017)"
+SciPost Physics,1612.04352v2,Dissipation-driven integrable fermionic systems: from graded Yangians to exact nonequilibrium steady states,"SciPost Phys. 3, 031 (2017)"
+SciPost Physics,1705.04103v1,A Short Introduction to Topological Quantum Computation,"SciPost Phys. 3, 021 (2017)"
+SciPost Physics,1701.00810v1,Mobile impurities in integrable models,"SciPost Phys. 3, 015 (2017)"
+SciPost Physics,1611.02131v2,Multiscale response of ionic systems to a spatially varying electric field,"SciPost Phys. 2, 017 (2017)"
+SciPost Physics,2203.01085v2,On Current-Squared Flows and ModMax Theories,"SciPost Phys. 13, 012 (2022)"
+SciPost Physics,2007.10352v2,Many-body quantum dynamics slows down at low density,"SciPost Phys. 9, 071 (2020)"
+SciPost Physics,scipost_202305_00036v1,Exploring the vortex phase diagram of Bogoliubov-de Gennes disordered superconductors,"SciPost Phys. 15, 196 (2023)"
+SciPost Physics,2407.20477v1,Photon counting statistics in Gaussian bosonic networks,"SciPost Phys. 18, 116 (2025)"
+SciPost Physics,2212.02403v1,Search for ultralight axion dark matter in a side-band analysis of a 199Hg free-spin precession signal,"SciPost Phys. 15, 058 (2023)"
+SciPost Physics,2405.02192v1,Tangentially Active Polymers in Cylindrical Channels,"SciPost Phys. 17, 107 (2024)"
+SciPost Physics,scipost_202505_00020v1,"The Sky Remembers everything: Celestial amplitude, Shadow and OPE in quadratic EFT of gravity","SciPost Phys. 19, 041 (2025)"
+SciPost Physics,scipost_202102_00031v1,The Loschmidt Index,"SciPost Phys. 10, 100 (2021)"
+SciPost Physics,1706.06098v1,How SU(2)$_4$ Anyons are Z$_3$ Parafermions,"SciPost Phys. 3, 037 (2017)"
+SciPost Physics,1706.09429v1,Absence of dynamical localization in interacting driven systems,"SciPost Phys. 3, 029 (2017)"
+SciPost Physics,2303.15393v1,Probing chaos in the spherical $p$-spin glass model,"SciPost Phys. 15, 190 (2023)"
+SciPost Physics,2002.05089v3,A dark state of Chern bands: Designing flat bands with higher Chern number,"SciPost Phys. 10, 112 (2021)"
+SciPost Physics,2306.10845v2,Boundary condition and reflection anomaly in $2+1$ dimensions,"SciPost Phys. 17, 068 (2024)"
+SciPost Physics,2103.06308v2,Weak integrability breaking and level spacing distribution,"SciPost Phys. 11, 037 (2021)"
+SciPost Physics,2305.08437v2,Nonlocality of Deep Thermalization,"SciPost Phys. 18, 107 (2025)"
+SciPost Physics,2106.05354v1,Variational truncated Wigner approximation for weakly interacting Bose fields: Dynamics of coupled condensates,"SciPost Phys. 12, 051 (2022)"
+SciPost Physics,2210.13840v2,High-fidelity realization of the AKLT state on a NISQ-era quantum processor,"SciPost Phys. 15, 170 (2023)"
+SciPost Physics,2103.00746v1,Fermionization and boundary states in 1+1 dimensions,"SciPost Phys. 11, 082 (2021)"
+SciPost Physics,2209.06069v4,Riemannian optimization of photonic quantum circuits in phase and Fock space,"SciPost Phys. 17, 082 (2024)"
+SciPost Physics,scipost_202109_00035v1,Exceptional points and pseudo-Hermiticity in real potential scattering,"SciPost Phys. 12, 109 (2022)"
+SciPost Physics,scipost_202102_00003v1,Resolving the nonequilibrium Kondo singlet in energy- and position-space using quantum measurements,"SciPost Phys. 10, 142 (2021)"
+SciPost Physics,2111.00955v2,Monopole Operators and Bulk-Boundary Relation in Holomorphic Topological Theories,"SciPost Phys. 14, 153 (2023)"
+SciPost Physics,1811.01912v2,Many-body localization in a quasiperiodic Fibonacci chain,"SciPost Phys. 6, 050 (2019)"
+SciPost Physics,1705.10800v2,(Non) equilibrium dynamics: a (broken) symmetry of the Keldysh generating functional,"SciPost Phys. 4, 008 (2018)"
+SciPost Physics,scipost_202103_00028v1,Quenches in initially coupled Tomonaga-Luttinger Liquids: a conformal field theory approach,"SciPost Phys. 11, 055 (2021)"
+SciPost Physics,2205.09349v1,Global symmetry and conformal bootstrap in the two-dimensional $Q$-state Potts model,"SciPost Phys. 14, 155 (2023)"
+SciPost Physics,1809.06272v2,"(1,0) gauge theories on the six-sphere","SciPost Phys. 6, 002 (2019)"
+SciPost Physics,2401.15948v1,AdvNF: Reducing Mode Collapse in Conditional Normalising Flows using Adversarial Learning,"SciPost Phys. 16, 132 (2024)"
+SciPost Physics,2107.07824v2,Relative entropic uncertainty relation for scalar quantum fields,"SciPost Phys. 12, 089 (2022)"
+SciPost Physics,1610.03042v2,QuSpin: a Python Package for Dynamics and Exact Diagonalisation of Quantum Many Body Systems part I: spin chains,"SciPost Phys. 2, 003 (2017)"
+SciPost Physics,scipost_202312_00042v1,Symmetries and anomalies of Kitaev spin-S models: Identifying symmetry-enforced exotic quantum matter,"SciPost Phys. 16, 100 (2024)"
+SciPost Physics,1804.00945v2,Reconstructing the gluon,"SciPost Phys. 5, 065 (2018)"
+SciPost Physics,1903.08482v2,Investigating ultrafast quantum magnetism with machine learning,"SciPost Phys. 7, 004 (2019)"
+SciPost Physics,scipost_202408_00011v1,Role of scaling dimensions in generalized noises in fractional quantum Hall tunneling due to a temperature bias,"SciPost Phys. 18, 058 (2025)"
+SciPost Physics,2202.11102v2,The Boring Monopole,"SciPost Phys. 13, 049 (2022)"
+SciPost Physics,1610.02914v2,Symmetric Wilson Loops beyond leading order,"SciPost Phys. 1, 013 (2016)"
+SciPost Physics,2104.00692v2,Information Dynamics in a Model with Hilbert Space Fragmentation,"SciPost Phys. 11, 074 (2021)"
+SciPost Physics,scipost_202301_00041v1,Continuously varying critical exponents in long-range quantum spin ladders,"SciPost Phys. 15, 087 (2023)"
+SciPost Physics,2007.08498v1,Constraining Electroweakinos in the Minimal Dirac Gaugino Model,"SciPost Phys. 9, 047 (2020)"
+SciPost Physics,2104.01075v2,Displaced Drude peak and bad metal from the interaction with slow fluctuations.,"SciPost Phys. 11, 039 (2021)"
+SciPost Physics,2007.11597v3,Exploring Jet Substructure in Semi-visible jets,"SciPost Phys. 10, 084 (2021)"
+SciPost Physics,scipost_202301_00020v1,Exact one-particle density matrix for SU(N ) fermionic matter-waves in the strong repulsive limit,"SciPost Phys. 15, 006 (2023)"
+SciPost Physics,2007.08182v1,Bistabilities and domain walls in weakly open quantum systems,"SciPost Phys. 9, 057 (2020)"
+SciPost Physics,2007.13781v2,Bulk-boundary-defect correspondence at disclinations in rotation-symmetric topological insulators and superconductors,"SciPost Phys. 10, 092 (2021)"
+SciPost Physics,1812.05109v2,Curiosities above c = 24,"SciPost Phys. 6, 053 (2019)"
+SciPost Physics,2306.17094v2,Phenomenological XXZ model for the competition between superconductivity and charge order in cuprates,"SciPost Phys. 15, 230 (2023)"
+SciPost Physics,1711.07770v1,Fluctuations of observables for free fermions in a harmonic trap at finite temperature,"SciPost Phys. 4, 014 (2018)"
+SciPost Physics,2304.13184v2,Tensor network variational optimizations for real-time dynamics: application to the time-evolution of spin liquids,"SciPost Phys. 15, 158 (2023)"
+SciPost Physics,2409.12781v2,On the topology of solutions to random continuous constraint satisfaction problems,"SciPost Phys. 18, 158 (2025)"
+SciPost Physics,2104.05797v2,Fractional magnetization plateaux of a spin-1/2 Heisenberg model on the Shastry-Sutherland lattice: effect of quantum XY interdimer coupling,"SciPost Phys. 12, 056 (2022)"
+SciPost Physics,2107.11385v1,Local measures of entanglement in black holes and CFTs,"SciPost Phys. 12, 079 (2022)"
+SciPost Physics,2404.01287v1,Understanding and utilizing the inner bonds of process tensors,"SciPost Phys. 18, 024 (2025)"
+SciPost Physics,1812.03801v1,Time-dependent study of disordered models with infinite projected entangled pair states,"SciPost Phys. 6, 031 (2019)"
+SciPost Physics,2205.02869v1,Thermal and dissipative effects on the heating transition in a driven critical system,"SciPost Phys. 13, 104 (2022)"
+SciPost Physics,1810.09576v2,Conditions for fully gapped topological superconductivity in topological insulator nanowires,"SciPost Phys. 6, 060 (2019)"
+SciPost Physics,scipost_202207_00018v1,Parity effects and universal terms of O(1) in the entanglement near a boundary,"SciPost Phys. 13, 110 (2022)"
+SciPost Physics,scipost_202108_00063v1,Persistent Current of SU(N) Fermions,"SciPost Phys. 12, 033 (2022)"
+SciPost Physics,1901.02891v1,Edge mode locality in perturbed symmetry protected topological order,"SciPost Phys. 6, 072 (2019)"
+SciPost Physics,scipost_202101_00007v1,Impurities in systems of noninteracting trapped fermions,"SciPost Phys. 10, 082 (2021)"
+SciPost Physics,scipost_202003_00048v1,Bounds on the entanglement entropy by the number entropy in non-interacting fermionic systems,"SciPost Phys. 8, 083 (2020)"
+SciPost Physics,scipost_202001_00038v1,The quasilocal degrees of freedom of Yang-Mills theory,"SciPost Phys. 10, 130 (2021)"
+SciPost Physics,2211.05806v1,Holography for bulk states in 3D quantum gravity,"SciPost Phys. 15, 054 (2023)"
+SciPost Physics,scipost_202111_00056v1,Enstrophy without boost symmetry,"SciPost Phys. 12, 136 (2022)"
+SciPost Physics,scipost_202301_00031v1,Learning Lattice Quantum Field Theories with Equivariant Continuous Flows,"SciPost Phys. 15, 238 (2023)"
+SciPost Physics,1703.10079v1,M$_k$ models: the field theory connection,"SciPost Phys. 3, 004 (2017)"
+SciPost Physics,1904.10004v1,Deep-Learning Jets with Uncertainties and More,"SciPost Phys. 8, 006 (2020)"
+SciPost Physics,1812.02126v1,Dynamical signatures of topological order in the driven-dissipative Kitaev chain,"SciPost Phys. 6, 026 (2019)"
+SciPost Physics,scipost_202212_00013v1,$\Delta S^z=2$ quantum magnetization discontinuities proportional in number to the spin $s$ in C$_{60}$: origin and the role of symmetry,"SciPost Phys. 15, 037 (2023)"
+SciPost Physics,2103.14569v2,Conjectures on Hidden Onsager Algebra Symmetries in Interacting Quantum Lattice Models,"SciPost Phys. 11, 066 (2021)"
+SciPost Physics,scipost_202202_00032v1,Topological characterization of Lieb-Schultz-Mattis constraints and applications to symmetry-enriched quantum criticality,"SciPost Phys. 13, 066 (2022)"
+SciPost Physics,scipost_202209_00064v1,Anisotropic higher rank $\mathbb{Z}_N$ topological phases on graphs,"SciPost Phys. 14, 106 (2023)"
+SciPost Physics,2102.08217v1,Coexistence of coarsening and mean field relaxation in the long-range Ising chain,"SciPost Phys. 10, 109 (2021)"
+SciPost Physics,1704.06649v2,Probing non-thermal density fluctuations in the one-dimensional Bose gas,"SciPost Phys. 3, 023 (2017)"
+SciPost Physics,2410.14779v1,Tighter Lower Bounds on Quantum Annealing Times,"SciPost Phys. 18, 159 (2025)"
+SciPost Physics,1908.03090v2,Time Dependent Variational Principle for Tree Tensor Networks,"SciPost Phys. 8, 024 (2020)"
+SciPost Physics,2012.01781v1,"Conformal field theories on deformed spheres, anomalies, and supersymmetry","SciPost Phys. 10, 063 (2021)"
+SciPost Physics,scipost_202305_00033v1,Dynamics of parafermionic states in transport measurements,"SciPost Phys. 15, 189 (2023)"
+SciPost Physics,2106.15132v1,Analytic conformal bootstrap and Virasoro primary fields in the Ashkin-Teller model,"SciPost Phys. 11, 089 (2021)"
+SciPost Physics,1901.08791v1,Compact bulk-machined electromagnets for quantum gas experiments,"SciPost Phys. 6, 048 (2019)"
+SciPost Physics,2007.13753v2,Hydrodynamics in lattice models with continuous non-Abelian symmetries,"SciPost Phys. 10, 015 (2021)"
+SciPost Physics,scipost_202104_00034v1,A novel background field approach to the confinement-deconfinement transition,"SciPost Phys. 12, 087 (2022)"
+SciPost Physics,1804.11323v2,Unruh effect for interacting particles with ultracold atoms,"SciPost Phys. 5, 061 (2018)"
+SciPost Physics,scipost_202202_00047v1,Unsupervised and supervised learning of interacting topological phases from single-particle correlation functions,"SciPost Phys. 14, 005 (2023)"
+SciPost Physics,1806.08679v1,Foliated fracton order from gauging subsystem symmetries,"SciPost Phys. 6, 041 (2019)"
+SciPost Physics,scipost_202111_00015v1,Magnetic properties of a capped kagome molecule with 60 quantum spins,"SciPost Phys. 12, 143 (2022)"
+SciPost Physics,1806.02626v1,Projective phase measurements in one-dimensional Bose gases,"SciPost Phys. 5, 046 (2018)"
+SciPost Physics,2408.00474v3,Generalized hydrodynamics of integrable quantum circuits,"SciPost Phys. 18, 135 (2025)"
+SciPost Physics,2503.09371v2,"Freelance Holography, Part I: Setting Boundary Conditions Free in Gauge/Gravity Correspondence","SciPost Phys. 19, 043 (2025)"
+SciPost Physics,scipost_202203_00020v1,Exact Gravity Duals for Simple Quantum Circuits,"SciPost Phys. 13, 061 (2022)"
+SciPost Physics,2312.11633v1,Conformal boundary conditions for a 4d scalar field,"SciPost Phys. 16, 090 (2024)"
+SciPost Physics,2011.04979v1,Kinetic field theory: Non-linear cosmic power spectra in the mean-field approximation,"SciPost Phys. 10, 153 (2021)"
+SciPost Physics,2206.08390v2,Lifting integrable models and long-range interactions,"SciPost Phys. 15, 241 (2023)"
+SciPost Physics,1803.06177v2,Deconstructing Little Strings with $\mathcal{N}=1$ Gauge Theories on Ellipsoids,"SciPost Phys. 4, 042 (2018)"
+SciPost Physics,scipost_202210_00072v1,Massive particle interferometry with lattice solitons,"SciPost Phys. 15, 187 (2023)"
+SciPost Physics,2202.08280v2,Gravitational Regge bounds,"SciPost Phys. 16, 034 (2024)"
+SciPost Physics,scipost_202306_00013v1,Monte Carlo matrix-product-state approach to the false vacuum decay in the monitored quantum Ising chain,"SciPost Phys. 15, 152 (2023)"
+SciPost Physics,1809.03197v2,Equations of state in generalized hydrodynamics,"SciPost Phys. 6, 023 (2019)"
+SciPost Physics,2002.00013v2,Anisotropy-mediated reentrant localization,"SciPost Phys. 13, 116 (2022)"
+SciPost Physics,2405.07651v1,InP/GaSb core-shell nanowires: a novel hole-based platform with strong spin-orbit coupling for full-shell hybrid devices,"SciPost Phys. 18, 069 (2025)"
+SciPost Physics,2104.13360v1,Engineering spectral properties of non-interacting lattice Hamiltonians,"SciPost Phys. 11, 109 (2021)"
+SciPost Physics,2305.13515v1,Interaction and collision of skyrmions in chiral antiferromagnets,"SciPost Phys. 18, 037 (2025)"
+SciPost Physics,scipost_202409_00004v1,Spectral properties of Levy Rosenzweig-Porter model via supersymmetric approach,"SciPost Phys. 18, 010 (2025)"
+SciPost Physics,2401.12607v1,Nonequilibrium quasiparticle distribution in superconducting resonators: effect of pair-breaking photons,"SciPost Phys. 17, 070 (2024)"
+SciPost Physics,scipost_202502_00024v1,Gaussian approximation of dynamic cavity equations for linearly-coupled stochastic dynamics,"SciPost Phys. 19, 019 (2025)"
+SciPost Physics,scipost_202208_00052v1,$\nu$-Flows: Conditional Neutrino Regression,"SciPost Phys. 14, 159 (2023)"
+SciPost Physics,2408.13322v1,"Spectral properties, localization transition and multifractal eigenvectors of the Laplacian on heterogeneous networks","SciPost Phys. 18, 047 (2025)"
+SciPost Physics,scipost_202010_00019v1,Signatures of a critical point in the many-body localization transition,"SciPost Phys. 10, 107 (2021)"
+SciPost Physics,2301.13840v2,Finite temperature spin diffusion in the Hubbard model in the strong coupling limit,"SciPost Phys. 15, 073 (2023)"
+SciPost Physics,scipost_202311_00039v1,Conformal maps and superfluid vortex dynamics on curved and bounded surfaces: the case of an elliptical boundary,"SciPost Phys. 17, 039 (2024)"
+SciPost Physics,scipost_202406_00013v1,Bilateral photon emission from a vibrating mirror and multiphoton entanglement generation,"SciPost Phys. 18, 067 (2025)"
+SciPost Physics,2112.11094v1,Universal Properties of Anisotropic Dipolar Bosons in Two Dimensions,"SciPost Phys. 13, 031 (2022)"
+SciPost Physics,1906.10694v2,Near horizon dynamics of three dimensional black holes,"SciPost Phys. 8, 010 (2020)"
+SciPost Physics,scipost_202302_00024v1,Interfacially adsorbed bubbles determine the shape of droplets,"SciPost Phys. 15, 164 (2023)"
+SciPost Physics,scipost_202106_00019v1,Competing topological orders in three dimensions,"SciPost Phys. 12, 069 (2022)"
+SciPost Physics,scipost_202106_00020v1,Towards a Quantum Fluid Theory of Correlated Many-Fermion Systems from First Principles,"SciPost Phys. 12, 062 (2022)"
+SciPost Physics,2003.08956v2,Transport signature of the magnetic Berezinskii-Kosterlitz-Thouless transition,"SciPost Phys. 10, 068 (2021)"
+SciPost Physics,1802.00006v1,Comments on a state-operator correspondence for the torus,"SciPost Phys. 5, 060 (2018)"
+SciPost Physics,2203.06155v2,On the Euclidean Action of de Sitter Black Holes and Constrained Instantons,"SciPost Phys. 14, 022 (2023)"
+SciPost Physics,2302.10449v1,Efficient phase-space generation for hadron collider event simulation,"SciPost Phys. 15, 169 (2023)"
+SciPost Physics,2307.03739v2,Dissipative preparation of a Floquet topological insulator in an optical lattice via bath engineering,"SciPost Phys. 17, 052 (2024)"
+SciPost Physics,scipost_202207_00029v1,UV completion of extradimensional Yang-Mills theory for Gauge-Higgs unification,"SciPost Phys. 15, 101 (2023)"
+SciPost Physics,scipost_202207_00037v1,Bootstrapping traceless symmetric $O(N)$ scalars,"SciPost Phys. 14, 068 (2023)"
+SciPost Physics,scipost_202310_00019v1,Bethe vectors and recurrence relations for twisted Yangian based models,"SciPost Phys. 17, 126 (2024)"
+SciPost Physics,2103.01808v2,Algebraic Theory of Quantum Synchronization and Limit Cycles under Dissipation,"SciPost Phys. 12, 097 (2022)"
+SciPost Physics,scipost_202406_00026v1,Anomaly inflow for CSS and fractonic lattice models and dualities via cluster state measurement,"SciPost Phys. 17, 113 (2024)"
+SciPost Physics,scipost_202205_00004v1,Activity driven transport in harmonic chains,"SciPost Phys. 13, 041 (2022)"
+SciPost Physics,2304.09001v1,Quasi-particle functional Renormalisation Group calculations in the two-dimensional t-t'-Hubbard model,"SciPost Phys. 15, 192 (2023)"
+SciPost Physics,2105.00014v2,Bloch oscillations and the lack of the decay of the false vacuum in a one-dimensional quantum spin chain,"SciPost Phys. 12, 061 (2022)"
+SciPost Physics,1812.00767v2,Diffusion in generalized hydrodynamics and quasiparticle scattering,"SciPost Phys. 6, 049 (2019)"
+SciPost Physics,2011.07944v2,Selection rules for the S-Matrix bootstrap,"SciPost Phys. 10, 122 (2021)"
+SciPost Physics,scipost_202011_00009v1,Investigation of the Néel phase of the frustrated Heisenberg antiferromagnet by differentiable symmetric tensor networks,"SciPost Phys. 10, 012 (2021)"
+SciPost Physics,1712.02131v2,"Landau levels, response functions and magnetic oscillations from a generalized Onsager relation","SciPost Phys. 4, 024 (2018)"
+SciPost Physics,scipost_202407_00012v1,Conventional single-gap $s-$wave superconductivity and hidden peak effect in single crystals of Mo$_{8}$Ga$_{41}$ superconductor,"SciPost Phys. 17, 117 (2024)"
+SciPost Physics,scipost_202211_00042v1,"Majorana lattice gauge theory: symmetry breaking, topological order and intertwined orders all in one","SciPost Phys. 14, 111 (2023)"
+SciPost Physics,scipost_202110_00006v1,Real-Time Evolution in the Hubbard Model with Infinite Repulsion,"SciPost Phys. 12, 028 (2022)"
+SciPost Physics,scipost_202312_00040v1,Normalizing Flows for High-Dimensional Detector Simulations,"SciPost Phys. 18, 081 (2025)"
+SciPost Physics,1706.08278v2,Skating on slippery ice,"SciPost Phys. 3, 042 (2017)"
+SciPost Physics,2106.13269v2,Low temperature quantum bounds on simple models,"SciPost Phys. 13, 006 (2022)"
+SciPost Physics,2206.14277v1,Integrable Floquet systems related to logarithmic conformal field theory,"SciPost Phys. 14, 084 (2023)"
+SciPost Physics,2204.00018v1,Chaos enhancement in large-spin chains,"SciPost Phys. 15, 022 (2023)"
+SciPost Physics,2309.05154v1,The functional generalization of the Boltzmann-Vlasov equation and its Gauge-like symmetry,"SciPost Phys. 16, 070 (2024)"
+SciPost Physics,scipost_202203_00042v1,Scattering Amplitudes and BCFW in $\mathcal{N}=2^*$ Theory,"SciPost Phys. 13, 008 (2022)"
+SciPost Physics,scipost_202211_00043v1,Anomalous Luttinger equivalence between temperature and curved spacetime: From black holes to thermal quenches,"SciPost Phys. 16, 084 (2024)"
+SciPost Physics,2105.01397v2,Role of Sb in the superconducting kagome metal CsV$_3$Sb$_5$ revealed by its anisotropic compression,"SciPost Phys. 12, 049 (2022)"
+SciPost Physics,scipost_202207_00039v1,Universal Chern number statistics in random matrix fields,"SciPost Phys. 15, 015 (2023)"
+SciPost Physics,1805.01904v2,Dark Matter in Anomaly-Free Gauge Extensions,"SciPost Phys. 5, 036 (2018)"
+SciPost Physics,scipost_202206_00005v1,Knots and entanglement,"SciPost Phys. 14, 141 (2023)"
+SciPost Physics,2301.06065v1,Quantum chaos in a harmonic waveguide with scatterers,"SciPost Phys. 15, 221 (2023)"
+SciPost Physics,scipost_202310_00028v1,Effect of next-nearest neighbor hopping on the single-particle excitations at finite temperature,"SciPost Phys. 16, 107 (2024)"
+SciPost Physics,scipost_202501_00046v1,Efficiency of Dynamical Decoupling for (Almost) Any Spin–Boson Model,"SciPost Phys. 19, 035 (2025)"
+SciPost Physics,scipost_202111_00036v1,Dynamics of the order parameter statistics in the long range Ising model,"SciPost Phys. 12, 126 (2022)"
+SciPost Physics,1809.04370v2,First steps towards the reconstruction of the squark flavour structure,"SciPost Phys. 6, 066 (2019)"
+SciPost Physics,1706.05012v2,Multifractality without fine-tuning in a Floquet quasiperiodic chain,"SciPost Phys. 4, 025 (2018)"
+SciPost Physics,1707.03403v2,The Infrared Physics of Bad Theories,"SciPost Phys. 3, 024 (2017)"
+SciPost Physics,2110.05383v2,Detection of Berezinskii-Kosterlitz-Thouless transition via Generative Adversarial Networks,"SciPost Phys. 12, 107 (2022)"
+SciPost Physics,1812.03020v2,Charge-current correlation equalities for quantum systems far from equilibrium,"SciPost Phys. 6, 068 (2019)"
+SciPost Physics,1607.07224v1,A conformal bootstrap approach to critical percolation in two dimensions,"SciPost Phys. 1, 009 (2016)"
+SciPost Physics,scipost_202407_00013v1,Fractionally Charged Particles at the Energy Frontier: The SM Gauge Group and One-Form Global Symmetry,"SciPost Phys. 18, 004 (2025)"
+SciPost Physics,scipost_202306_00017v1,Higgs associated production with a vector decaying to two fermions in the geoSMEFT,"SciPost Phys. 16, 019 (2024)"
+SciPost Physics,2308.15540v4,The two critical temperatures conundrum in La$_{1.83}$Sr$_{0.17}$CuO$_4$,"SciPost Phys. 16, 148 (2024)"
+SciPost Physics,2104.06269v1,Density matrices in integrable face models,"SciPost Phys. 11, 057 (2021)"
+SciPost Physics,2205.13837v2,Itinerant ferromagnetism in dilute SU(N) Fermi gases,"SciPost Phys. 14, 038 (2023)"
+SciPost Physics,scipost_202101_00010v1,How to GAN Higher Jet Resolution,"SciPost Phys. 13, 064 (2022)"
+SciPost Physics,2406.14435v1,The superconducting clock-circuit: Improving the coherence of Josephson radiation beyond the thermodynamic uncertainty relation,"SciPost Phys. 17, 140 (2024)"
+SciPost Physics,2312.13231v1,Random Matrices and the Free Energy of Ising-Like Models with Disorder,"SciPost Phys. 17, 122 (2024)"
+SciPost Physics,scipost_201907_00003v1,Connecting quasinormal modes and heat kernels in 1-loop determinants,"SciPost Phys. 8, 017 (2020)"
+SciPost Physics,1712.08639v2,"Time-Reversal Symmetry, Anomalies, and Dualities in (2+1)$d$","SciPost Phys. 5, 006 (2018)"
+SciPost Physics,2311.17160v1,Chiral adiabatic transmission protected by Fermi surface topology,"SciPost Phys. 18, 098 (2025)"
+SciPost Physics,1707.05671v1,Time evolution of effective central charge and signatures of RG irreversibility after a quantum quench,"SciPost Phys. 4, 016 (2018)"
+SciPost Physics,scipost_202307_00016v1,Probing Muon $g-2$ at a Future Muon Collider,"SciPost Phys. 16, 072 (2024)"
+SciPost Physics,1802.08853v1,Transfer matrix spectrum for cyclic representations of the 6-vertex reflection algebra II,"SciPost Phys. 5, 026 (2018)"
+SciPost Physics,scipost_202005_00013v1,From deconfined spinons to coherent magnons in an antiferromagnetic Heisenberg chain with long range interactions,"SciPost Phys. 10, 110 (2021)"
+SciPost Physics,scipost_202207_00002v1,Interference dynamics of matter-waves of SU($N$) fermions,"SciPost Phys. 15, 181 (2023)"
+SciPost Physics,scipost_202005_00007v1,Universal Bounds on Transport in Holographic Systems with Broken Translations,"SciPost Phys. 9, 007 (2020)"
+SciPost Physics,2205.07897v1,Slightly broken higher-spin current in bosonic and fermionic QED in the large-$N$ limit,"SciPost Phys. 15, 072 (2023)"
+SciPost Physics,1707.09371v2,Time Quasilattices in Dissipative Dynamical Systems,"SciPost Phys. 5, 001 (2018)"
+SciPost Physics,2409.07047v2,Population Dynamics of Schr?dinger Cats,"SciPost Phys. 18, 046 (2025)"
+SciPost Physics,2001.06493v1,Renormalization to localization without a small parameter,"SciPost Phys. 8, 049 (2020)"
+SciPost Physics,2105.09089v1,Unsupervised mapping of phase diagrams of 2D systems from infinite projected entangled-pair states via deep anomaly detection,"SciPost Phys. 11, 025 (2021)"
+SciPost Physics,2009.04512v2,Phonon redshift and Hubble friction in an expanding BEC,"SciPost Phys. 10, 064 (2021)"
+SciPost Physics,scipost_201912_00047v1,Yang-Baxter integrable Lindblad equations,"SciPost Phys. 8, 044 (2020)"
+SciPost Physics,2402.13835v2,Loop equations for generalised eigenvalue models,"SciPost Phys. 17, 017 (2024)"
+SciPost Physics,1809.08268v2,Equilibration towards generalized Gibbs ensembles in non-interacting theories,"SciPost Phys. 7, 038 (2019)"
+SciPost Physics,1801.09977v2,Comparing many-body approaches against the helium atom exact solution,"SciPost Phys. 6, 040 (2019)"
+SciPost Physics,scipost_202211_00022v1,Network construction of non-Abelian chiral spin liquids,"SciPost Phys. 14, 105 (2023)"
+SciPost Physics,2302.00703v2,Spectral statistics of a minimal quantum glass model,"SciPost Phys. 15, 084 (2023)"
+SciPost Physics,1807.01125v2,Modular Invariance Faces Precision Neutrino Data,"SciPost Phys. 5, 042 (2018)"
+SciPost Physics,scipost_202312_00051v1,Towards a data-driven model of hadronization using normalizing flows,"SciPost Phys. 17, 045 (2024)"
+SciPost Physics,2303.05013v2,Electron addition spectral functions of low-density polaron liquids,"SciPost Phys. 15, 110 (2023)"
+SciPost Physics,2307.02374v1,Joint distribution of currents in the symmetric exclusion process,"SciPost Phys. 16, 016 (2024)"
+SciPost Physics,scipost_202309_00007v1,Invariant approach to the Driven Jaynes-Cummings model,"SciPost Phys. 16, 007 (2024)"
+SciPost Physics,1803.09755v2,Full Counting Statistics in the Transverse Field Ising Chain,"SciPost Phys. 4, 043 (2018)"
+SciPost Physics,2205.11542v1,Quenched random mass disorder in the large N theory of vector bosons,"SciPost Phys. 14, 039 (2023)"
+SciPost Physics,2304.09900v1,Constraints on physical computers in holographic spacetimes,"SciPost Phys. 16, 024 (2024)"
+SciPost Physics,2103.01920v1,Towards traversable wormholes from force-free plasmas,"SciPost Phys. 12, 086 (2022)"
+SciPost Physics,scipost_202111_00022v1,Tripartite information at long distances,"SciPost Phys. 12, 153 (2022)"
+SciPost Physics,2408.04006v1,Generalizations of Kitaev's honeycomb model from braided fusion categories,"SciPost Phys. 18, 170 (2025)"
+SciPost Physics,2112.13771v1,Inferring nuclear structure from heavy isobar collisions using Trajectum,"SciPost Phys. 15, 041 (2023)"
+SciPost Physics,2011.13445v1,Phase Space Sampling and Inference from Weighted Events with Autoregressive Flows,"SciPost Phys. 10, 038 (2021)"
+SciPost Physics,2311.05087v2,Boundary vertex algebras for 3d $\mathcal{N}=4$ rank-0 SCFTs,"SciPost Phys. 17, 057 (2024)"
+SciPost Physics,2405.09005v3,Cons-training Tensor Networks: Embedding and Optimization Over Discrete Linear Constraints,"SciPost Phys. 18, 192 (2025)"
+SciPost Physics,2004.13738v2,The Vacua of Dipolar Cavity Quantum Electrodynamics,"SciPost Phys. 9, 066 (2020)"
+SciPost Physics,2407.17350v1,2d dualities from 4d,"SciPost Phys. 18, 180 (2025)"
+SciPost Physics,1812.09329v1,QuCumber: wavefunction reconstruction with neural networks,"SciPost Phys. 7, 009 (2019)"
+SciPost Physics,2307.03000v1,Holographic Weyl anomaly in string theory,"SciPost Phys. 16, 027 (2024)"
+SciPost Physics,scipost_202307_00022v1,Dual symplectic classical circuits: An exactly solvable model of many-body chaos,"SciPost Phys. 16, 049 (2024)"
+SciPost Physics,1802.00277v3,Momentum-space and real-space Berry curvatures in Mn$_{3}$Sn,"SciPost Phys. 5, 063 (2018)"
+SciPost Physics,1911.01995v3,Diffusion from Convection,"SciPost Phys. 9, 075 (2020)"
+SciPost Physics,1812.11705v1,Exceptional Chern-Simons-Matter Dualities,"SciPost Phys. 7, 056 (2019)"
+SciPost Physics,scipost_202305_00008v1,Boundary states of Three Dimensional Topological Order and the Deconfined Quantum Critical Point,"SciPost Phys. 15, 231 (2023)"
+SciPost Physics,2003.04281v2,On Scalar Products in Higher Rank Quantum Separation of Variables,"SciPost Phys. 9, 086 (2020)"
+SciPost Physics,scipost_202110_00021v1,Pairing Instabilities of the Yukawa-SYK Models with Controlled Fermion Incoherence,"SciPost Phys. 12, 151 (2022)"
+SciPost Physics,scipost_202403_00038v1,Pairing Symmetry and Fermion Projective Symmetry Groups,"SciPost Phys. 17, 161 (2024)"
+SciPost Physics,scipost_202310_00011v1,Rotation-equivariant Graph Neural Networks for Learning Glassy Liquids Representations,"SciPost Phys. 16, 136 (2024)"
+SciPost Physics,1710.08415v1,An integrable Lorentz-breaking deformation of two-dimensional CFTs,"SciPost Phys. 5, 048 (2018)"
+SciPost Physics,2202.05304v1,Spin conductivity of the XXZ chain in the antiferromagnetic massive regime,"SciPost Phys. 12, 158 (2022)"
+SciPost Physics,2306.17837v2,Gauging tensor networks with belief propagation,"SciPost Phys. 15, 222 (2023)"
+SciPost Physics,2007.03638v3,Riemannian optimization of isometric tensor networks,"SciPost Phys. 10, 040 (2021)"
+SciPost Physics,2108.01708v2,Proposal for realizing anomalous Floquet insulators via Chern band annihilation,"SciPost Phys. 12, 124 (2022)"
+SciPost Physics,2402.00105v1,On a class of selection rules without group actions in field theory and string theory,"SciPost Phys. 17, 169 (2024)"
+SciPost Physics,scipost_202404_00031v1,Generative Learning of Continuous Data by Tensor Networks,"SciPost Phys. 18, 096 (2025)"
+SciPost Physics,1612.02436v2,Non-gaussianity of the critical 3d Ising model,"SciPost Phys. 2, 001 (2017)"
+SciPost Physics,2310.09334v2,On the Virasoro fusion kernel at $c=25$,"SciPost Phys. 17, 058 (2024)"
+SciPost Physics,2407.17913v1,Extracting the symmetries of nonequilibrium quantum many-body systems,"SciPost Phys. 18, 044 (2025)"
+SciPost Physics,2003.07868v2,Reinterpretation of LHC Results for New Physics: Status and Recommendations after Run 2,"SciPost Phys. 9, 022 (2020)"
+SciPost Physics,1903.09058v1,Thermodynamic limit of the two-spinon form factors for the zero field XXX chain,"SciPost Phys. 6, 076 (2019)"
+SciPost Physics,1909.07407v1,Operator Entanglement in Local Quantum Circuits I: Chaotic Dual-Unitary Circuits,"SciPost Phys. 8, 067 (2020)"
+SciPost Physics,1908.03952v1,Constraining new physics from Higgs measurements with Lilith: update to LHC Run 2 results,"SciPost Phys. 7, 052 (2019)"
+SciPost Physics,1905.05194v1,Thermal Decay without Information Loss in Horizonless Microstate Geometries,"SciPost Phys. 7, 063 (2019)"
+SciPost Physics,2503.18902v1,Variational solution of the superconducting Anderson impurity model and the band-edge singularity phenomena,"SciPost Phys. 19, 006 (2025)"
+SciPost Physics,2206.07720v2,Holographic thermal correlators from supersymmetric instantons,"SciPost Phys. 14, 116 (2023)"
+SciPost Physics,scipost_202210_00061v1,Coherent forward scattering as a robust probe of multifractality in critical disordered media,"SciPost Phys. 14, 057 (2023)"
+SciPost Physics,scipost_202008_00006v1,Relative entropy in scattering and the S-matrix bootstrap,"SciPost Phys. 9, 081 (2020)"
+SciPost Physics,2410.18285v1,BV Formalism and Partition Functions,"SciPost Phys. 18, 202 (2025)"
+SciPost Physics,scipost_202408_00001v1,Carrollian $\mathscr Lw_{1+\infty}$ representation from twistor space,"SciPost Phys. 17, 118 (2024)"
+SciPost Physics,1711.03867v2,Scalar products and norm of Bethe vectors for integrable models based on $U_q(\widehat{\mathfrak{gl}}_{n})$,"SciPost Phys. 4, 006 (2018)"
+SciPost Physics,2312.13498v2,Extracting subleading corrections in entanglement entropy at quantum phase transitions,"SciPost Phys. 17, 010 (2024)"
+SciPost Physics,1908.06977v1,Superfluids as Higher-form Anomalies,"SciPost Phys. 8, 047 (2020)"
+SciPost Physics,scipost_202301_00012v1,Concentration of quantum equilibration and an estimate of the recurrence time,"SciPost Phys. 15, 165 (2023)"
+SciPost Physics,2005.01334v2,Correlation functions by Separation of Variables: the XXX spin chain,"SciPost Phys. 10, 006 (2021)"
+SciPost Physics,scipost_202011_00003v1,Mapping current and activity fluctuations in exclusion processes: consequences and open questions,"SciPost Phys. 10, 028 (2021)"
+SciPost Physics,2411.07783v1,Geometric constructions of generalized dual-unitary circuits from biunitarity,"SciPost Phys. 18, 182 (2025)"
+SciPost Physics,1704.01973v1,Efficient Quantum Monte Carlo simulations of highly frustrated magnets: the frustrated spin-1/2 ladder,"SciPost Phys. 3, 005 (2017)"
+SciPost Physics,2310.14966v2,Rational Q-systems at Root of Unity I. Closed Chains,"SciPost Phys. 16, 129 (2024)"
+SciPost Physics,2301.01363v2,Gaussian-state Ansatz for the non-equilibrium dynamics of quantum spin lattices,"SciPost Phys. 14, 151 (2023)"
+SciPost Physics,2401.13029v1,Two infinite families of facets of the holographic entropy cone,"SciPost Phys. 17, 084 (2024)"
+SciPost Physics,scipost_202011_00015v1,The antiferromagnetic $S=1/2$ Heisenberg model on the C$_{60}$ fullerene geometry,"SciPost Phys. 10, 087 (2021)"
+SciPost Physics,2306.16382v1,Time-dependent Schwinger boson mean-field theory of supermagnonic propagation in 2D antiferromagnets,"SciPost Phys. 17, 159 (2024)"
+SciPost Physics,scipost_202411_00035v1,New Physics Through Flavor Tagging at FCC-ee,"SciPost Phys. 18, 152 (2025)"
+SciPost Physics,2103.16468v1,Importance Sampling Scheme for the Stochastic Simulation of Quantum Spin Dynamics,"SciPost Phys. 11, 048 (2021)"
+SciPost Physics,2211.00698v1,Current mean values in the XYZ model,"SciPost Phys. 14, 158 (2023)"
+SciPost Physics,2503.02744v1,"Vacua, Symmetries, and Higgsing of Chern-Simons Matter Theories","SciPost Phys. 18, 174 (2025)"
+SciPost Physics,1606.08268v1,Role of fluctuations in the phase transitions of coupled plaquette spin models of glasses,"SciPost Phys. 1, 007 (2016)"
+SciPost Physics,1608.06639v2,Entanglement of Exact Excited Eigenstates of the Hubbard Model in Arbitrary Dimension,"SciPost Phys. 3, 043 (2017)"
+SciPost Physics,2410.06342v2,Describing Hadronization via Histories and Observables for Monte-Carlo Event Reweighting,"SciPost Phys. 18, 054 (2025)"
+SciPost Physics,2409.07544v1,Fusion of Low-Entanglement Excitations in 2D Toric Code,"SciPost Phys. 18, 106 (2025)"
+SciPost Physics,2004.07113v2,Collision rate ansatz for quantum integrable systems,"SciPost Phys. 9, 040 (2020)"
+SciPost Physics,scipost_202207_00027v1,Quantum spin spiral ground state of the ferrimagnetic sawtooth chain,"SciPost Phys. 14, 052 (2023)"
+SciPost Physics,2108.07829v1,Mechanisms for the emergence of Gaussian correlations,"SciPost Phys. 12, 113 (2022)"
+SciPost Physics,2310.16878v2,"Topological holography, quantum criticality, and boundary states","SciPost Phys. 18, 213 (2025)"
+SciPost Physics,2004.02590v1,Hall viscosity and conductivity of two-dimensional chiral superconductors,"SciPost Phys. 9, 006 (2020)"
+SciPost Physics,scipost_202409_00030v1,Knizhnik-Zamolodchikov equations and integrable hyperbolic Landau-Zener models,"SciPost Phys. 18, 212 (2025)"
+SciPost Physics,2306.01887v1,Two-dimensional Ising and Potts model with long-range bond disorder: a renormalization group approach,"SciPost Phys. 15, 135 (2023)"
+SciPost Physics,1808.04380v2,"Walking, Weak first-order transitions, and Complex CFTs II. Two-dimensional Potts model at $Q>4$","SciPost Phys. 5, 050 (2018)"
+SciPost Physics,2402.06558v2,The Asymptotic Structure of Cosmological Integrals,"SciPost Phys. 19, 029 (2025)"
+SciPost Physics,scipost_202408_00012v1,Conformal line defects at finite temperature,"SciPost Phys. 18, 018 (2025)"
+SciPost Physics,2107.04043v1,Information Scrambling with Conservation Laws,"SciPost Phys. 12, 117 (2022)"
+SciPost Physics,scipost_202108_00053v1,The origin of the period-$2T/7$ quasi-breathing in disk-shaped Gross-Pitaevskii breathers,"SciPost Phys. 12, 092 (2022)"
+SciPost Physics,2309.08412v1,A new integrable structure associated to the Camassa-Holm peakons,"SciPost Phys. 15, 228 (2023)"
+SciPost Physics,2208.12233v1,Unitarity Cuts of the Worldsheet,"SciPost Phys. 14, 015 (2023)"
+SciPost Physics,2306.17676v1,SModelS v2.3: enabling global likelihood analyses,"SciPost Phys. 15, 185 (2023)"
+SciPost Physics,2001.04320v1,Traveling skyrmions in chiral antiferromagnets,"SciPost Phys. 8, 086 (2020)"
+SciPost Physics,1803.04938v2,Parity and the modular bootstrap,"SciPost Phys. 5, 022 (2018)"
+SciPost Physics,scipost_202208_00072v1,Nonsymmorphic spin-space cubic groups and SU(2)$_1$ conformal invariance in one-dimensional spin-1/2 models,"SciPost Phys. 17, 097 (2024)"
+SciPost Physics,scipost_202503_00003v1,Scalar products and norm of Bethe vectors in $\mathfrak{o}_{2n+1}$ invariant integrable models,"SciPost Phys. 19, 023 (2025)"
+SciPost Physics,1902.05550v2,A Web of 2d Dualities: ${\bf Z}_2$ Gauge Fields and Arf Invariants,"SciPost Phys. 7, 007 (2019)"
+SciPost Physics,1905.13361v2,Anomalies in the Space of Coupling Constants and Their Dynamical Applications II,"SciPost Phys. 8, 002 (2020)"
+SciPost Physics,scipost_202202_00044v1,Hamiltonian reconstruction as metric for variational studies,"SciPost Phys. 13, 063 (2022)"
+SciPost Physics,2304.03236v1,Nonlinear Response in Diffusive Systems,"SciPost Phys. 16, 047 (2024)"
+SciPost Physics,2310.17302v1,Mott transition and pseudogap of the square-lattice Hubbard model: results from center-focused cellular dynamical mean-field theory,"SciPost Phys. 16, 059 (2024)"
+SciPost Physics,scipost_202308_00041v1,Horizon Strings as 3d Black Hole Microstates,"SciPost Phys. 15, 210 (2023)"
+SciPost Physics,2304.01028v1,BRST invariant formulation of the Bell-CHSH inequality in gauge field theories,"SciPost Phys. 15, 201 (2023)"
+SciPost Physics,2405.00170v1,Self-force framework for transition-to-plunge waveforms,"SciPost Phys. 17, 056 (2024)"
+SciPost Physics,2304.04792v2,Topologically stable ergodicity breaking from emergent higher-form symmetries in generalized quantum loop models,"SciPost Phys. 16, 068 (2024)"
+SciPost Physics,scipost_202406_00015v1,On perturbation around closed exclusion processes,"SciPost Phys. 17, 092 (2024)"
+SciPost Physics,scipost_201912_00044v1,Microscopic theory of fractional excitations in gapless quantum Hall states: semi-quantized quantum Hall states,"SciPost Phys. 8, 031 (2020)"
+SciPost Physics,2210.04362v1,Universality class of the mode-locked glassy random laser,"SciPost Phys. 14, 144 (2023)"
+SciPost Physics,2202.11718v2,Sailing past the End of the World and discovering the Island,"SciPost Phys. 13, 075 (2022)"
+SciPost Physics,1904.11975v2,The equilibrium landscape of the Heisenberg spin chain,"SciPost Phys. 7, 033 (2019)"
+SciPost Physics,1710.03258v3,Phases Of Adjoint QCD$_3$ And Dualities,"SciPost Phys. 5, 007 (2018)"
+SciPost Physics,scipost_202310_00009v1,Aspects of Categorical Symmetries from Branes: SymTFTs and Generalized Charges,"SciPost Phys. 17, 025 (2024)"
+SciPost Physics,scipost_202312_00015v1,$x-y$ duality in Topological Recursion for exponential variables via Quantum Dilogarithm,"SciPost Phys. 17, 065 (2024)"
+SciPost Physics,2210.00019v2,Two Invertible Networks for the Matrix Element Method,"SciPost Phys. 15, 094 (2023)"
+SciPost Physics,2109.06869v2,Inhomogeneous quantum quenches in the sine-Gordon theory,"SciPost Phys. 12, 144 (2022)"
+SciPost Physics,2211.01403v2,Exact multi-instantons in topological string theory,"SciPost Phys. 15, 179 (2023)"
+SciPost Physics,2207.12427v2,Restoration of the non-Hermitian bulk-boundary correspondence via topological amplification,"SciPost Phys. 15, 173 (2023)"
+SciPost Physics,1606.08702v2,Nonlinear Luttinger liquid: Exact result for the Green function in terms of the fourth Painlevé transcendent,"SciPost Phys. 2, 005 (2017)"
+SciPost Physics,1606.01173v2,Tapered amplifier laser with frequency-shifted feedback,"SciPost Phys. 1, 002 (2016)"
+SciPost Physics,2106.02730v2,"""Spectrally gapped"" random walks on networks: a Mean First Passage Time formula","SciPost Phys. 11, 088 (2021)"
+SciPost Physics,1610.01540v2,Universal front propagation in the quantum Ising chain with domain-wall initial states,"SciPost Phys. 1, 014 (2016)"
+SciPost Physics,2203.15670v1,Quantum engineering of a synthetic thermal bath for bosonic atoms in a one-dimensional optical lattice via Markovian feedback control,"SciPost Phys. 13, 059 (2022)"
+SciPost Physics,2412.14434v2,Anomalous Continuous Translations,"SciPost Phys. 19, 031 (2025)"
+SciPost Physics,2212.08976v1,Apparent Fine Tunings for Field Theories with Broken Space-Time Symmetries,"SciPost Phys. 16, 045 (2024)"
+SciPost Physics,2308.13459v2,Reweighting Monte Carlo Predictions and Automated Fragmentation Variations in Pythia 8,"SciPost Phys. 16, 134 (2024)"
+SciPost Physics,1607.02983v2,Transfer matrix spectrum for cyclic representations of the 6-vertex reflection algebra I,"SciPost Phys. 2, 009 (2017)"
+SciPost Physics,2412.15857v1,On the relation between fractional charge and statistics,"SciPost Phys. 18, 197 (2025)"
+SciPost Physics,scipost_202301_00027v1,Integrability and quench dynamics in the spin-1 central spin XX model,"SciPost Phys. 15, 030 (2023)"
+SciPost Physics,1702.01926v2,Four-derivative couplings and BPS dyons in heterotic CHL orbifolds,"SciPost Phys. 3, 008 (2017)"
+SciPost Physics,2312.12502v2,Staying on Top of SMEFT-Likelihood Analyses,"SciPost Phys. 18, 108 (2025)"
+SciPost Physics,2309.16469v2,Functional Renormalization Group for fermions on a one dimensional lattice at arbitrary filling,"SciPost Phys. 17, 054 (2024)"
+SciPost Physics,2104.10059v1,Chiral Anomaly Trapped in Weyl Metals: Nonequilibrium Valley Polarization at Zero Magnetic Field,"SciPost Phys. 11, 046 (2021)"
+SciPost Physics,1712.07842v1,Momentum correlations as signature of sonic Hawking radiation in Bose-Einstein condensates,"SciPost Phys. 4, 019 (2018)"
+SciPost Physics,2307.08440v2,Temporal fluctuations of correlators in integrable and chaotic quantum systems,"SciPost Phys. 15, 244 (2023)"
+SciPost Physics,2504.06681v1,Mechanical stability of resonant Bose-Fermi mixtures,"SciPost Phys. 19, 039 (2025)"
+SciPost Physics,2008.12786v2,Diving into a holographic superconductor,"SciPost Phys. 10, 009 (2021)"
+SciPost Physics,2111.01157v2,Stabilizing the Laughlin state of light: dynamics of hole fractionalization,"SciPost Phys. 13, 107 (2022)"
+SciPost Physics,scipost_202403_00026v1,"Suppression of the superfluid Kelvin-Helmholtz instability due to massive vortex cores, friction and confinement","SciPost Phys. 17, 076 (2024)"
+SciPost Physics,2008.01734v1,Conductance asymmetries in mesoscopic superconducting devices due to finite bias,"SciPost Phys. 10, 037 (2021)"
+SciPost Physics,2305.05774v2,Fusion Surface Models: 2+1d Lattice Models from Fusion 2-Categories,"SciPost Phys. 16, 143 (2024)"
+SciPost Physics,2109.03266v2,Generalized dilaton gravity in 2d,"SciPost Phys. 12, 032 (2022)"
+SciPost Physics,scipost_202211_00019v1,A time-dependent regularization of the Redfield equation,"SciPost Phys. 15, 117 (2023)"
+SciPost Physics,scipost_202410_00015v1,Monopole Breaking of Chern-Weil Symmetries,"SciPost Phys. 18, 162 (2025)"
+SciPost Physics,2012.00388v3,Closed hierarchy of Heisenberg equations in integrable models with Onsager algebra,"SciPost Phys. 10, 124 (2021)"
+SciPost Physics,2112.14736v2,A definition of primary operators in $J\bar T$-deformed CFTs,"SciPost Phys. 13, 045 (2022)"
+SciPost Physics,2211.12543v2,"Lieb-Schultz-Mattis, Luttinger, and 't Hooft -- anomaly matching in lattice systems","SciPost Phys. 15, 051 (2023)"
+SciPost Physics,2402.19356v3,Trans-series from condensates,"SciPost Phys. 18, 101 (2025)"
+SciPost Physics,2002.08711v1,Microscopic derivation of Ginzburg-Landau theories for hierarchical quantum Hall states,"SciPost Phys. 8, 079 (2020)"
+SciPost Physics,2310.11350v2,Large Deviations in the Symmetric Simple Exclusion Process with Slow Boundaries: A Hydrodynamic Perspective,"SciPost Phys. 17, 033 (2024)"
+SciPost Physics,2010.06511v2,Low rank compression in the numerical solution of the nonequilibrium Dyson equation,"SciPost Phys. 10, 091 (2021)"
+SciPost Physics,scipost_202105_00045v1,Discrete gauging and Hasse diagrams,"SciPost Phys. 11, 026 (2021)"
+SciPost Physics,2111.13242v1,Spin and Orbital Spectroscopy in the Absence of Coulomb Blockade in Lead Telluride Nanowire Quantum Dots,"SciPost Phys. 13, 089 (2022)"
+SciPost Physics,2203.01058v1,Universal suppression of superfluid weight by non-magnetic disorder in $s$-wave superconductors independent of quantum geometry and band dispersion,"SciPost Phys. 13, 086 (2022)"
+SciPost Physics,2010.04172v1,Counting D1-D5-P Microstates in Supergravity,"SciPost Phys. 10, 018 (2021)"
+SciPost Physics,2301.08404v1,Low-energy excitations and transport functions of the one-dimensional Kondo insulator,"SciPost Phys. 14, 166 (2023)"
+SciPost Physics,2401.09540v1,The partial Bondi gauge: Gauge fixings and asymptotic charges,"SciPost Phys. 16, 076 (2024)"
+SciPost Physics,1802.05349v1,Generating dense packings of hard spheres by soft interaction design,"SciPost Phys. 4, 039 (2018)"
+SciPost Physics,2101.07814v2,Symmetry-resolved dynamical purification in synthetic quantum matter,"SciPost Phys. 12, 106 (2022)"
+SciPost Physics,scipost_202407_00006v1,The deformed Inozemtsev spin chain,"SciPost Phys. 17, 155 (2024)"
+SciPost Physics,2312.17091v1,Vortex loop operators and quantum M2-branes,"SciPost Phys. 17, 016 (2024)"
+SciPost Physics,scipost_202105_00024v1,Isospin asymmetry in holographic baryonic matter,"SciPost Phys. 11, 029 (2021)"
+SciPost Physics,scipost_202401_00026v1,Born Again,"SciPost Phys. 16, 124 (2024)"
+SciPost Physics,2501.01486v1,A microscopic realization of dS$_3$,"SciPost Phys. 18, 131 (2025)"
+SciPost Physics,1711.00873v2,Hydrodynamics of the interacting Bose gas in the Quantum Newton Cradle setup,"SciPost Phys. 6, 070 (2019)"
+SciPost Physics,2104.09518v1,Navigator Function for the Conformal Bootstrap,"SciPost Phys. 11, 072 (2021)"
+SciPost Physics,1811.09427v2,Equilibrium Fluctuations in Maximally Noisy Extended Quantum Systems,"SciPost Phys. 6, 045 (2019)"
+SciPost Physics,2003.08227v1,Modulation induced transport signatures in correlatedelectron waveguides,"SciPost Phys. 9, 051 (2020)"
+SciPost Physics,scipost_202203_00046v1,Integrable quadratic structures in peakon models,"SciPost Phys. 13, 044 (2022)"
+SciPost Physics,2203.09537v2,Factorization and global symmetries in holography,"SciPost Phys. 14, 019 (2023)"
+SciPost Physics,scipost_202102_00005v1,Archimedean screw in driven chiral magnets,"SciPost Phys. 11, 009 (2021)"
+SciPost Physics,1612.04381v4,Bad Metals from Fluctuating Density Waves,"SciPost Phys. 3, 025 (2017)"
