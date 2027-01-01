@@ -1,6 +1,6 @@
-# Data for "Boundaries of Objectivity in LLM-Based Peer Review: A Multi-Discipline Controlled Experiment on Extrinsic Cues and Content Attributes"
+# Prompts, data, and analysis code for a controlled study of LLM-based peer review
 
-This repository contains the prompts and the paper-level processed data supporting the main analyses reported in the paper.
+This repository contains the prompts, the paper-level processed data, and the statistical analysis code for a study of how author, affiliation, country/region, funding, and AI-use cues affect LLM-based peer review.
 
 ## Contents
 
@@ -9,7 +9,21 @@ prompts/   Prompt templates used for review generation, rating, key-point extrac
 data/
   papers.csv        The 1,200 sampled papers (400 per dataset) and their content attributes
   llm_reviews.csv   Paper-level LLM review results for 2 models x 3 datasets x 23 groups (55,200 rows)
+  llm_review_details.csv   Key-point counts and dimension ratings for the same 55,200 rows
+  expert_dimension_ratings.csv   Mean expert dimension ratings of the 1,200 papers
+code/
+  analysis.py       Statistical analysis
+  requirements.txt  Python packages
 ```
+
+## Running the analysis
+
+```
+pip install -r code/requirements.txt
+python code/analysis.py
+```
+
+The script writes its output to `results/` as CSV files named after the tables and figures that they support: Table 3, Tables S21–S62, Fig. 2B, Fig. S12, and the statistics shown in Figs. S4–S11, S14–S73, and S22–S105. Confidence intervals of correlation coefficients are based on the Fisher z transformation. Confidence intervals of changes in ranking correlation (Table S23) are based on 5,000 bootstrap resamples. The bootstrap and the replacement simulation (1,000 replications) use a fixed random seed (2026), which reproduces the published values.
 
 ## data/papers.csv
 
@@ -42,6 +56,22 @@ data/
 | cosine | Cosine similarity |
 | n_strengths | Number of items under "Potential reasons for acceptance" in the LLM review |
 | n_weaknesses | Number of items under "Potential reasons for rejection" in the LLM review |
+
+## data/llm_review_details.csv
+
+The columns `model`, `dataset`, `group` and `paper_id` identify the same rows as in `llm_reviews.csv`. Dimension ratings are means over five independent runs and are blank for datasets in which the dimension is not rated. `statistics` is also blank in nine rows without a valid rating.
+
+| Column | Description |
+|---|---|
+| n_llm_points | Number of key points extracted from the LLM review |
+| n_expert_points | Mean number of key points per expert review of the paper |
+| soundness, presentation, contribution, confidence | ICLR 2025 dimension ratings (1–4 for the first three, 1–5 for confidence) |
+| citation, design, reproducibility, statistics, availability, support | F1000 Research dimension ratings (0 = no, 1 = partly, 2 = yes) |
+| validity, significance, originality, clarity | SciPost Physics dimension ratings (0–5) |
+
+## data/expert_dimension_ratings.csv
+
+The columns `dataset` and `paper_id` identify the same papers as in `papers.csv`. The remaining columns use the same names and scales as the dimension ratings in `llm_review_details.csv` and give the mean over the expert reviews of each paper. They are blank for datasets in which the dimension is not rated. For F1000 Research, answers other than yes, partly or no (such as "not applicable") are excluded, and a cell is blank when no expert review of the paper gives a valid answer.
 
 ## Scoring
 
