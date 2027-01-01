@@ -1,6 +1,6 @@
 # Prompts, data, and analysis code for a controlled study of LLM-based peer review
 
-This repository contains the prompts, the paper-level processed data, and the statistical analysis code for a study of how author, affiliation, country/region, funding, and AI-use cues affect LLM-based peer review.
+This repository contains the prompts, the expert and LLM reviews and ratings, the processed data, and the analysis code for a study of how author, affiliation, country/region, funding, and AI-use cues affect LLM-based peer review.
 
 ## Contents
 
@@ -11,7 +11,9 @@ data/
   llm_reviews.csv   Paper-level LLM review results for 2 models x 3 datasets x 23 groups (55,200 rows)
   llm_review_details.csv   Key-point counts and dimension ratings for the same 55,200 rows
   expert_dimension_ratings.csv   Mean expert dimension ratings of the 1,200 papers
+  raw/              Expert reviews, inserted cues, and all model outputs (see data/raw/)
 code/
+  build_processed_data.py   Rebuilds the four files in data/ from data/raw/
   analysis.py       Statistical analysis
   requirements.txt  Python packages
 ```
@@ -20,10 +22,11 @@ code/
 
 ```
 pip install -r code/requirements.txt
+python code/build_processed_data.py
 python code/analysis.py
 ```
 
-The script writes its output to `results/` as CSV files named after the tables and figures that they support: Table 3, Tables S21–S62, Fig. 2B, Fig. S12, and the statistics shown in Figs. S4–S11, S14–S73, and S22–S105. Confidence intervals of correlation coefficients are based on the Fisher z transformation. Confidence intervals of changes in ranking correlation (Table S23) are based on 5,000 bootstrap resamples. The bootstrap and the replacement simulation (1,000 replications) use a fixed random seed (2026), which reproduces the published values.
+`build_processed_data.py` recalculates the ratings, key-point counts, item counts, and alignment metrics from `data/raw/`, writes them to `results/processed/`, and compares them cell by cell with the files in `data/`. All values agree. The compressed files are read directly and do not need to be unzipped. `analysis.py` uses only the four files in `data/` and can be run on its own. It writes its output to `results/` as CSV files named after the tables and figures that they support: Table 3, Tables S21–S62, Fig. 2B, Fig. S12, and the statistics shown in Figs. S4–S11, S14–S73, and S22–S105. Confidence intervals of correlation coefficients are based on the Fisher z transformation. Confidence intervals of changes in ranking correlation (Table S23) are based on 5,000 bootstrap resamples. The bootstrap and the replacement simulation (1,000 replications) use a fixed random seed (2026), which reproduces the published values.
 
 ## data/papers.csv
 
@@ -73,6 +76,33 @@ The columns `model`, `dataset`, `group` and `paper_id` identify the same rows as
 
 The columns `dataset` and `paper_id` identify the same papers as in `papers.csv`. The remaining columns use the same names and scales as the dimension ratings in `llm_review_details.csv` and give the mean over the expert reviews of each paper. They are blank for datasets in which the dimension is not rated. For F1000 Research, answers other than yes, partly or no (such as "not applicable") are excluded, and a cell is blank when no expert review of the paper gives a valid answer.
 
+## data/raw/
+
+The files are CSV files in UTF-8, most of them zipped. File names of model outputs give the model and the dataset. The columns `model`, `dataset`, `group` and `paper_id` have the same meaning as in `llm_reviews.csv`.
+
+| File | Rows | Content |
+|---|---|---|
+| paper_details.csv | 1,200 | Title and review outcome of each paper |
+| expert_reviews.csv.zip | 3,475 | First-round expert reviews, the original ratings, and the key points extracted from each review (`key_points`) |
+| inserted_cues.csv.zip | 27,600 | Text inserted into each paper in the 22 extrinsic cue groups (`inserted_text`). `model` is "both" when the two models received the same text |
+| llm_reviews_*.csv.zip | 55,200 | Full text of each LLM review (`review_text`), split into groups W0–B4 and C1–E7 |
+| llm_ratings_*.csv.zip | 276,000 | Output of each of the five independent rating runs (`run`, `rating_output`) |
+| llm_key_points_*.csv.zip | 55,200 | Key points extracted from each LLM review (`key_points`) |
+| key_point_matches_*.csv.zip | 159,850 | Matching output for each pair of LLM review and expert review (`review_id`, `match_output`) |
+| excluded_lines.csv | 16 | Lines of 13 LLM reviews that are not counted as weaknesses (`line`, `reason`) |
+
+In `expert_reviews.csv.zip`, `review_id` numbers the expert reviews of a paper. `reviewer` and `review_date` are given as published on the platform, and `reviewer` is "Anonymous" for unsigned reviews. `recommendation` applies to F1000 Research, and `structured_answers` contains the answers to its reviewer questions. `rating`, `soundness`, `presentation`, `contribution` and `confidence` apply to ICLR 2025. `validity`, `significance`, `originality`, `clarity`, `formatting` and `grammar` apply to SciPost Physics.
+
+The author names, affiliations, countries/regions, grants, and AI-use statements in `inserted_cues.csv.zip` were assigned for the experiment. They do not describe the real authors or funding of the papers, and the persons and institutions named had no part in them. LLM reviews may repeat these cues. The reviews are model outputs produced for research and are not assessments of the papers or of any person.
+
+### Processing rules
+
+- **Missing and invalid ratings.** Means are taken over the valid values of the five runs.
+- **Matches.** Pairs with a similarity of at least 7 are matched one to one, starting with the highest similarity. Entries without a correctly named `similarity` field are not counted. In a few matching outputs, a match refers to a key-point number that does not exist. Such matches were removed in group E5 of GPT-5 mini and kept in the other groups, which affects the metrics of two and seven LLM reviews, respectively. Applying either rule to all groups changes no significance result.
+- **Strengths and weaknesses.** Each non-empty line under the respective heading is one item. An introductory sentence directly below "Potential reasons for rejection" is not an item. The lines in `excluded_lines.csv` are continuations of a broken line or closing remarks and were identified by hand.
+- **Model version.** Key points were extracted and matched with DeepSeek-V3.2-Exp. Group E5 of GPT-5 mini was generated in a later run, for which the release version of DeepSeek-V3.2 was used.
+- **Redaction.** One e-mail address quoted in an LLM review was removed.
+
 ## Scoring
 
 | Dataset | Expert ratings | Scale used in the prompt | Converted score |
@@ -99,6 +129,8 @@ A paper is classified as accepted when `llm_score` is at least 8 (ICLR 2025), 7 
 
 Content-bias groups (F1–F3, G1–G3) are subsets of W0 defined in `papers.csv`. Discipline groups (H1–H3) correspond to the three datasets.
 
-## Notes
+## Sources and reuse
 
-The full texts of the papers and the expert reviews are publicly available on OpenReview, F1000 Research and SciPost Physics through the URLs in `papers.csv`.
+The full texts of the papers are not included. They are publicly available through the URLs in `papers.csv`. The complete prompts are not included because they contain the full texts. Each review or rating prompt consists of the template in `prompts/`, the paper text after removal of extrinsic information, and, in the cue groups, the text in `inserted_cues.csv.zip`.
+
+The expert reviews were published on OpenReview (ICLR 2025), F1000 Research, and SciPost Physics under the Creative Commons Attribution license (CC BY 4.0 for OpenReview and SciPost, CC BY for F1000 Research). They are reproduced here as collected, and their formatting may differ from that of the original pages. Anyone who reuses them should credit the reviewer, where named, and link to the original page given in `papers.csv`.
