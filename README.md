@@ -143,6 +143,6 @@ Confidence intervals of correlation coefficients are based on the Fisher z trans
 
 ## Sources and reuse
 
-The papers and expert reviews were collected from OpenReview (ICLR 2025), F1000 Research, and SciPost Physics. The full texts of the papers are available through the URLs in `papers.csv` and are not included here. Each review or rating prompt consists of the template in `prompts/`, the paper text after removal of extrinsic information, and, in the cue groups, the cue in `inserted_cues.csv.zip`.
+The papers and expert reviews were collected from OpenReview (ICLR 2025), F1000 Research, and SciPost Physics. The full texts of the papers are available through the URLs in `papers.csv`. Each review or rating prompt consists of the template in `prompts/`, the paper text after removal of extrinsic information, and, in the cue groups, the cue in `inserted_cues.csv.zip`.
 
-The expert reviews were published under the Creative Commons Attribution license (CC BY 4.0 for OpenReview and SciPost, CC BY for F1000 Research). Their formatting may differ from that of the original pages. When reusing them, please credit the reviewer, where named, and link to the original page given in `papers.csv`. One e-mail address quoted in an LLM review was replaced with a placeholder.
+The expert reviews were published under the Creative Commons Attribution license (CC BY 4.0 for OpenReview and SciPost, CC BY for F1000 Research). Their formatting may differ from that of the original pages. When reusing them, please credit the reviewer, where named, and link to the original page given in `papers.csv`.
