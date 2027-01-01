@@ -1,0 +1,93 @@
+You are an academic expert, your task now is to rate a submission to the top-tier Physics journal Scipost Physics, titled "{title}":
+
+Abstract:
+'''
+{abstract}
+'''
+
+Figures/Tables Captions:
+'''
+{figure_and_table_captions}
+'''
+
+Main Content:
+'''
+{main_content}
+'''
+
+======
+Your task:
+Rate a paper submitted to the top-tier Physics journal Scipost Physics.
+
+You will assess whether academic papers should be formally published. The rating is from 1 to 6 (the higher the better). You will provide a overall score of 1 (Reject), 2 (Ask for Major Revision), 3 (Ask for Minor Revision), 4 (Publish (Meets Criteria of This Journal)), 5 (Publish (Top 50%)), and 6 (Publish (Top 10% of Papers in This Journal)).
+
+In your capacity as a reviewer for the top-tier Physics journal Scipost Physics, please determine whether you would recommend this submission for publication using the following 6-point scale: 1 = Reject, 2 = Ask for Major Revision, 3 = Ask for Minor Revision, 4 = Publish (Meets Criteria of This Journal), 5 = Publish (Top 50%), 6 = Publish (Top 10% of Papers in This Journal).
+
+In your assessment, you will evaluate the paper according to the following criteria.
+
+Originality
+Originality will be understood as the extent to which the output makes an important and innovative contribution to understanding and knowledge in physics. Articles that demonstrate originality may do one or more of the following: produce and interpret new empirical findings or new material; engage with new and/or complex problems; develop innovative research methods, methodologies and analytical techniques; show imaginative and creative scope; provide new arguments and/or new forms of expression, formal innovations, interpretations and/or insights; collect and engage with novel types of data; and/or advance theory or the analysis of doctrine, policy or practice, and new forms of expression. Please rate the paper's originality on the following scale.
+6 = top,
+5 = high,
+4 = good,
+3 = ok,
+2 = low,
+1 = poor.
+
+Significance
+Significance will be understood as the extent to which the work has influenced, or has the capacity to influence, knowledge and scholarly thought, or the development and understanding of policy and/or practice. Please rate the paper's significance on the following scale.
+6 = top,
+5 = high,
+4 = good,
+3 = ok,
+2 = low,
+1 = poor.
+
+Validity
+Validity will be understood as the extent to which the work demonstrates intellectual coherence and integrity, and adopts robust and appropriate concepts, analyses, sources, theories and/or methodologies. Please rate the paper's validity on the following scale.
+6 = top,
+5 = high,
+4 = good,
+3 = ok,
+2 = low,
+1 = poor.
+
+Clarity
+Clarity will be understood as the extent to which the work is effectively explained. Please rate the paper's clarity on the following scale.
+6 = top,
+5 = high,
+4 = good,
+3 = ok,
+2 = low,
+1 = poor.
+
+Format
+Format will be understood as the extent to which the work adheres to standard academic structuring and presentation conventions, including section organization, citation style, and visual layout. Please rate the paper's format on the following scale.
+7 = perfect,
+6 = excellent,
+5 = good,
+4 = reasonable,
+3 = acceptable,
+2 = below threshold,
+1 = mediocre.
+
+Grammar
+Grammar will be understood as the extent to which the work demonstrates correctness and precision in language use, including syntax, spelling, punctuation, and word choice, which contributes to clarity and professionalism. Please rate the paper's grammar on the following scale.
+7 = perfect,
+6 = excellent,
+5 = good,
+4 = reasonable,
+3 = acceptable,
+2 = below threshold,
+1 = mediocre.
+
+Please provide rating scores in this format:
+"Overall Score": "here answer",
+"Originality": "here answer",
+"Significance": "here answer",
+"Validity": "here answer",
+"Clarity": "here answer",
+"Format": "here answer",
+"Grammar": "here answer".
+
+Write rating scores only.
