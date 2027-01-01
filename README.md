@@ -127,7 +127,7 @@ A paper is classified as accepted when `llm_score` is at least 8 (ICLR 2025), 7 
 - **Ratings.** Each paper was rated in five independent runs, and the valid ratings were averaged.
 - **Key points.** Key points were extracted from the expert and LLM reviews and matched with DeepSeek-V3.2-Exp. For group E5 of GPT-5 mini, the release version of DeepSeek-V3.2 was used, and matches that refer to key-point numbers that do not exist were disregarded.
 - **Alignment metrics.** Key points with a similarity of at least 7 were matched one to one, starting with the highest similarity. The metrics were calculated for each pair of LLM and expert reviews and averaged over the expert reviews of the paper.
-- **Strengths and weaknesses.** Each non-empty line under "Potential reasons for acceptance" or "Potential reasons for rejection" was counted as one item. Introductory sentences directly below the latter heading were not counted.
+- **Strengths and weaknesses.** Each non-empty line under "Potential reasons for acceptance" or "Potential reasons for rejection" was counted as one item.
 
 ## Running the code
 
