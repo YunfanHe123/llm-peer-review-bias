@@ -137,7 +137,7 @@ python code/process_data.py
 python code/analysis.py
 ```
 
-`process_data.py` converts the raw data into the paper-level data in `data/`. The zipped files are read directly. `analysis.py` uses the paper-level data and writes the results to `results/` as CSV files named after the corresponding tables and figures: Table 3, Tables S21–S62, Fig. 2B, Fig. S12, and the statistics shown in Figs. S4–S11, S14–S73, and S22–S105. The paper-level data are included, so `analysis.py` can also be run on its own.
+`process_data.py` converts the raw data into the paper-level data in `data/`. The zipped files are read directly. `analysis.py` uses the paper-level data and writes the results to `results/` as CSV files named after the corresponding tables and figures: Table 3, Tables S21–S62, Fig. 2B, Fig. S12, and the statistics shown in Figs. S4–S11, S14–S73, and S22–S105.
 
 Confidence intervals of correlation coefficients are based on the Fisher z transformation, and those of changes in ranking correlation (Table S23) on 5,000 bootstrap resamples. The replacement simulation uses 1,000 replications. The random seed is 2026.
 
